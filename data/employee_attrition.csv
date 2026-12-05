@@ -1,0 +1,1019 @@
+EmployeeID,Age,Gender,Department,JobRole,Education,MaritalStatus,YearsAtCompany,MonthlyIncome,OverTime,JobSatisfaction,EnvironmentSatisfaction,WorkLifeBalance,TrainingTimesLastYear,Attrition
+E0955,24,Male,Research & Development,Laboratory Technician,College,Married,2.0,6529.0,No,4,2.0,4.0,2,No
+E0201,34,Male,Sales,Sales Executive,Doctor,Single,10.0,5613.0,No,4,1.0,3.0,1,No
+E0149,37,Female,Research & Development,Research Director,Master,Married,19.0,7650.0,No,4,4.0,2.0,1,No
+E0066,40,Female,Finance,Financial Analyst,Bachelor,Married,22.0,9467.0,No,3,4.0,2.0,5,Yes
+E0554,50,Male,IT,Systems Analyst,Doctor,Divorced,13.0,6114.0,No,2,3.0,3.0,5,No
+E0106,27,Female,Finance,Financial Analyst,Master,Married,6.0,6126.0,No,3,3.0,3.0,6,No
+E0186,27,Female,Sales,Sales Representative,Bachelor,Divorced,7.0,5641.0,No,3,2.0,3.0,6,No
+E0019,35,Female,Research & Development,Laboratory Technician,Below College,Single,17.0,5895.0,No,1,2.0,1.0,6,No
+E0098,22,Male,Research & Development,Research Scientist,Master,Single,2.0,3788.0,No,1,1.0,2.0,0,No
+E0363,33,Female,Finance,Accountant,Bachelor,Divorced,0.0,4472.0,No,1,2.0,2.0,5,No
+E0249,33,Female,Research & Development,Research Director,College,Divorced,4.0,1958.0,No,2,2.0,1.0,1,No
+E0904,42,Female,Research & Development,Research Director,Below College,Married,20.0,9711.0,No,1,3.0,3.0,4,Yes
+E0481,38,Male,Human Resources,HR Manager,Master,Married,10.0,6441.0,No,3,4.0,2.0,6,No
+E0272,40,Male,Research & Development,Research Director,Master,Divorced,7.0,4792.0,No,3,1.0,3.0,6,No
+E0170,45,Female,Sales,Sales Executive,College,Divorced,23.0,9785.0,No,4,3.0,4.0,0,No
+E0715,36,Male,Sales,Sales Executive,Below College,Single,7.0,7057.0,No,1,2.0,3.0,6,No
+E0327,35,Male,IT,Software Engineer,Below College,Divorced,5.0,5806.0,No,2,,4.0,1,No
+E0240,27,Male,IT,IT Support,Master,Single,1.0,4178.0,Yes,2,1.0,1.0,6,No
+E0656,33,Female,Research & Development,Research Scientist,College,Single,15.0,7519.0,Yes,2,4.0,4.0,4,Yes
+E0965,30,Female,Sales,Sales Representative,Doctor,Divorced,1.0,1200.0,No,2,2.0,1.0,0,No
+E0365,19,Female,Research & Development,Laboratory Technician,College,Married,0.0,5697.0,No,4,1.0,4.0,6,No
+E0940,19,Female,Human Resources,HR Manager,Master,Married,1.0,3733.0,No,2,4.0,3.0,2,No
+E0308,40,Male,Research & Development,Research Director,Master,Married,21.0,7581.0,No,3,3.0,1.0,6,Yes
+E0857,41,Male,Human Resources,HR Manager,Master,Divorced,21.0,9624.0,No,1,1.0,3.0,1,No
+E0542,21,Female,Research & Development,Research Director,Bachelor,Married,2.0,2103.0,No,3,3.0,3.0,2,No
+E0750,25,Male,IT,Software Engineer,Doctor,Divorced,2.0,5480.0,No,1,3.0,1.0,5,No
+E0396,38,Male,Finance,Accountant,Bachelor,Married,13.0,8045.0,No,2,3.0,4.0,5,No
+E0078,42,Female,Sales,Sales Representative,College,Married,10.0,4411.0,Yes,4,2.0,2.0,3,No
+E0377,40,Female,Research & Development,Research Scientist,College,Single,1.0,6436.0,No,2,3.0,4.0,5,No
+E0147,32,Male,Finance,Financial Analyst,Below College,Divorced,10.0,7556.0,No,2,4.0,1.0,3,No
+E0085,36,Female,Sales,Sales Manager,Below College,Married,2.0,6261.0,No,2,4.0,2.0,0,No
+E0416,25,Female,Research & Development,Laboratory Technician,Below College,Single,1.0,5002.0,Yes,2,2.0,3.0,6,Yes
+E0183,20,Male,Sales,Sales Representative,Master,Single,1.0,1200.0,Yes,2,,,3,No
+E0572,38,Male,Finance,Accountant,Master,Married,5.0,5630.0,No,4,1.0,3.0,3,No
+E0969,46,Male,Research & Development,Laboratory Technician,Doctor,Single,26.0,10543.0,No,1,2.0,3.0,0,No
+E0024,31,Male,Finance,Accountant,College,Divorced,13.0,6648.0,No,2,4.0,4.0,3,No
+E0178,47,Female,Finance,Accountant,Master,Single,23.0,9608.0,No,3,2.0,4.0,0,No
+E0105,35,Male,Human Resources,HR Specialist,College,Married,9.0,6293.0,No,4,2.0,1.0,5,No
+E0129,45,Female,Research & Development,Research Scientist,Bachelor,Married,23.0,7295.0,Yes,4,2.0,3.0,0,Yes
+E0679,47,Male,Research & Development,Research Scientist,Below College,Single,22.0,9299.0,No,4,2.0,2.0,3,No
+E0578,35,Female,Sales,Sales Executive,Bachelor,Married,6.0,7094.0,No,4,1.0,3.0,3,No
+E0011,20,Female,Human Resources,HR Manager,College,Divorced,2.0,3342.0,Yes,1,2.0,2.0,5,No
+E0938,35,Male,Finance,Finance Manager,Bachelor,Divorced,5.0,6631.0,No,1,4.0,3.0,2,Yes
+E0446,32,Female,IT,Systems Analyst,College,Single,14.0,6286.0,No,1,2.0,3.0,0,Yes
+E0433,24,Male,Research & Development,Laboratory Technician,Bachelor,Divorced,4.0,5296.0,No,1,3.0,3.0,5,No
+E0048,19,Male,IT,Software Engineer,College,Divorced,0.0,3309.0,Yes,1,3.0,4.0,1,No
+E0202,42,Female,Research & Development,Research Director,College,Divorced,14.0,9310.0,No,4,1.0,2.0,4,Yes
+E0128,28,Female,Research & Development,Research Scientist,College,Married,5.0,5861.0,Yes,2,4.0,4.0,1,No
+E0947,24,Female,IT,Systems Analyst,College,Married,,,Yes,3,4.0,1.0,6,No
+E0114,24,Male,Finance,Financial Analyst,Bachelor,Married,6.0,7490.0,No,1,2.0,3.0,4,No
+E0728,51,Male,Research & Development,Research Scientist,Bachelor,Divorced,19.0,8075.0,No,3,2.0,4.0,5,No
+E0414,36,Female,Sales,Sales Manager,Doctor,Divorced,3.0,5742.0,Yes,3,2.0,2.0,6,No
+E0163,36,Male,Research & Development,Laboratory Technician,Doctor,Single,0.0,4944.0,No,2,1.0,4.0,2,No
+E0873,38,Male,Research & Development,Research Director,Bachelor,Divorced,0.0,2567.0,Yes,3,4.0,3.0,0,No
+E0167,40,Male,Research & Development,Research Scientist,Master,Divorced,,4958.0,Yes,1,1.0,4.0,0,Yes
+E0310,38,Female,IT,IT Support,Master,Married,1.0,3735.0,Yes,4,3.0,1.0,3,Yes
+E0288,40,Male,Sales,Sales Representative,Bachelor,Divorced,12.0,4830.0,No,1,4.0,1.0,5,Yes
+E0574,38,Female,IT,Software Engineer,Doctor,Married,6.0,2954.0,No,4,2.0,3.0,4,No
+E0581,24,Female,Research & Development,Research Scientist,Master,Married,5.0,5293.0,No,2,2.0,1.0,6,No
+E0527,47,Male,Research & Development,Laboratory Technician,Doctor,Married,8.0,6401.0,No,3,4.0,2.0,4,No
+E0957,22,Male,Finance,Accountant,Doctor,Divorced,4.0,,No,1,2.0,2.0,1,No
+E0317,25,Female,Finance,Accountant,College,Married,2.0,1755.0,No,2,,1.0,3,No
+E0474,20,Male,IT,Systems Analyst,Doctor,Single,1.0,4199.0,No,1,4.0,1.0,5,No
+E0468,36,Male,Research & Development,Research Director,Master,Married,12.0,6302.0,Yes,3,2.0,2.0,1,Yes
+E0608,31,Male,IT,IT Support,Below College,Married,4.0,5481.0,Yes,1,,4.0,3,No
+E0176,35,Female,IT,IT Support,Doctor,Married,2.0,4996.0,No,4,1.0,3.0,6,No
+E0945,40,Female,Research & Development,Research Director,Master,Single,16.0,7138.0,Yes,3,4.0,1.0,6,No
+E0116,35,Female,IT,Software Engineer,College,Married,6.0,4426.0,No,3,4.0,4.0,1,No
+E0760,44,Male,IT,Software Engineer,Below College,Divorced,7.0,7455.0,No,1,4.0,3.0,3,No
+E0642,34,Male,IT,Systems Analyst,Below College,Single,16.0,6689.0,Yes,3,1.0,1.0,4,No
+E0696,24,Female,IT,Systems Analyst,Below College,Divorced,4.0,6065.0,No,2,3.0,1.0,2,Yes
+E0775,29,Female,IT,Systems Analyst,College,Divorced,0.0,3893.0,Yes,2,2.0,1.0,1,No
+E0702,45,Male,Research & Development,Research Director,Doctor,Married,24.0,9721.0,Yes,1,2.0,3.0,2,Yes
+E0998,39,Female,Research & Development,Research Scientist,Bachelor,Divorced,2.0,,No,2,2.0,2.0,2,No
+E0499,18,Male,Research & Development,Laboratory Technician,Bachelor,Married,0.0,3341.0,No,1,4.0,4.0,6,No
+E0523,33,Female,Finance,Finance Manager,Below College,Single,3.0,3896.0,Yes,3,2.0,3.0,4,Yes
+E0997,35,Male,Human Resources,HR Manager,Master,Married,3.0,5444.0,Yes,4,3.0,2.0,5,Yes
+E0250,37,Female,Human Resources,HR Specialist,Bachelor,Single,9.0,6247.0,No,3,1.0,1.0,2,No
+E0868,28,Female,Finance,Finance Manager,Bachelor,Divorced,5.0,4323.0,Yes,3,3.0,4.0,2,No
+E0637,27,Female,Sales,Sales Executive,Bachelor,Single,5.0,6065.0,No,1,,4.0,0,No
+E0565,49,Male,Sales,Sales Manager,Master,Divorced,8.0,4332.0,Yes,4,1.0,1.0,5,Yes
+E0169,37,Male,Finance,Financial Analyst,Master,Divorced,0.0,5153.0,No,2,3.0,2.0,5,No
+E0650,35,Male,IT,Software Engineer,Below College,Married,15.0,6299.0,No,1,3.0,1.0,6,No
+E0992,34,Female,Human Resources,HR Specialist,Master,Married,1.0,5867.0,Yes,1,2.0,4.0,2,Yes
+E0404,42,Female,Research & Development,Research Director,College,Married,17.0,9154.0,Yes,4,3.0,2.0,5,No
+E0599,43,Male,Research & Development,Research Director,Below College,Married,1.0,4889.0,No,2,3.0,4.0,3,No
+E0928,38,Female,Research & Development,Laboratory Technician,Master,Divorced,0.0,,No,3,2.0,2.0,1,Yes
+E0315,43,Male,Sales,Sales Representative,Bachelor,Married,12.0,4511.0,Yes,3,1.0,1.0,0,No
+E0773,30,Male,Sales,Sales Representative,College,Single,2.0,3881.0,No,4,4.0,1.0,5,No
+E0039,43,Male,Human Resources,HR Manager,College,Divorced,3.0,5693.0,No,1,4.0,3.0,1,No
+E0592,31,Female,IT,IT Support,Master,Divorced,2.0,4902.0,No,3,2.0,3.0,5,No
+E0096,38,Male,IT,Systems Analyst,Doctor,Married,6.0,6184.0,No,3,1.0,4.0,2,No
+E0737,33,Male,Sales,Sales Representative,Doctor,Divorced,4.0,5310.0,Yes,3,3.0,1.0,1,Yes
+E0230,33,Male,Research & Development,,Master,Single,13.0,5595.0,Yes,2,1.0,1.0,5,Yes
+E0165,41,Male,Research & Development,Laboratory Technician,Master,Divorced,11.0,9567.0,No,2,3.0,1.0,1,No
+E0951,23,Male,Sales,Sales Manager,Master,Single,2.0,6824.0,No,2,,1.0,2,No
+E0194,35,Female,Sales,Sales Representative,College,Divorced,3.0,2475.0,No,2,1.0,4.0,6,No
+E0096,38,Male,IT,Systems Analyst,Doctor,Married,6.0,6184.0,No,3,1.0,4.0,2,No
+E0109,32,Male,Research & Development,Research Scientist,College,Divorced,6.0,5105.0,Yes,2,3.0,3.0,2,No
+E0306,30,Female,Sales,Sales Executive,Doctor,Single,1.0,6595.0,No,3,4.0,1.0,1,No
+E0407,31,Male,Finance,Finance Manager,Bachelor,Divorced,11.0,4436.0,No,2,2.0,4.0,1,No
+E0716,48,Female,Sales,Sales Representative,Doctor,Divorced,29.0,12923.0,No,3,,4.0,3,No
+E0950,45,Female,IT,Software Engineer,Bachelor,Divorced,14.0,9122.0,No,3,3.0,4.0,3,No
+E0072,37,Female,Research & Development,Research Director,Doctor,Divorced,4.0,4131.0,No,2,4.0,4.0,1,No
+E0643,49,Male,Sales,Sales Representative,Below College,Single,16.0,8650.0,Yes,1,2.0,3.0,2,Yes
+E0518,35,Female,IT,IT Support,College,Divorced,13.0,,No,3,3.0,3.0,1,No
+E0157,32,Female,Human Resources,,Master,Married,13.0,9389.0,No,2,2.0,3.0,5,No
+E0822,48,Female,Human Resources,HR Manager,College,Single,7.0,6182.0,No,2,2.0,2.0,5,No
+E0967,60,Female,Finance,Financial Analyst,Doctor,Divorced,0.0,7426.0,No,3,2.0,1.0,4,Yes
+E0293,27,Male,Research & Development,Research Director,Below College,Married,6.0,3682.0,No,3,3.0,4.0,5,No
+E0693,44,Female,Sales,Sales Executive,Bachelor,Single,2.0,5444.0,No,1,2.0,3.0,2,No
+E0530,46,Male,Finance,Finance Manager,Doctor,Single,23.0,9997.0,Yes,4,2.0,3.0,5,No
+E0682,39,Male,Research & Development,Laboratory Technician,Doctor,Divorced,10.0,5343.0,No,2,4.0,4.0,6,Yes
+E0628,40,Female,Research & Development,Laboratory Technician,Master,Divorced,3.0,6087.0,No,3,2.0,2.0,2,No
+E0087,45,Female,Research & Development,Laboratory Technician,Master,Single,23.0,9497.0,No,4,3.0,4.0,4,No
+E0672,49,Female,Sales,Sales Representative,Master,Single,0.0,5312.0,No,1,1.0,2.0,5,No
+E0990,31,Female,IT,Systems Analyst,Bachelor,Single,12.0,6357.0,No,2,,4.0,3,No
+E0943,37,Female,Sales,Sales Manager,Below College,Divorced,5.0,5121.0,No,4,2.0,4.0,6,No
+E0903,32,Female,Sales,Sales Executive,Master,Divorced,9.0,3841.0,Yes,2,3.0,3.0,0,No
+E0254,46,Male,Sales,Sales Manager,Master,Single,28.0,9606.0,Yes,3,4.0,4.0,5,No
+E0880,26,Male,Research & Development,Research Scientist,Bachelor,Married,3.0,5726.0,No,1,2.0,2.0,0,No
+E0995,35,Female,Finance,Finance Manager,Master,Single,17.0,6505.0,No,4,3.0,4.0,6,No
+E0983,37,Female,IT,Software Engineer,Master,Single,14.0,6167.0,No,4,4.0,4.0,1,No
+E0944,23,Female,Research & Development,Research Scientist,Below College,Married,4.0,5535.0,No,3,3.0,1.0,5,No
+E0415,50,Female,IT,IT Support,Master,Single,1.0,5621.0,No,3,2.0,2.0,3,No
+E0102,25,Female,Research & Development,Laboratory Technician,Below College,Single,7.0,6875.0,Yes,4,4.0,4.0,4,No
+E0043,23,Male,IT,IT Support,College,Divorced,1.0,5487.0,No,1,4.0,3.0,6,No
+E0770,35,Female,Research & Development,Research Scientist,Master,Divorced,12.0,7868.0,No,4,2.0,2.0,5,No
+E0175,37,Male,Sales,Sales Executive,College,Married,12.0,8343.0,No,1,1.0,3.0,2,No
+E0379,50,Male,Sales,Sales Representative,Below College,Divorced,11.0,9165.0,No,3,3.0,3.0,3,No
+E0976,21,Male,Research & Development,Laboratory Technician,Bachelor,Divorced,3.0,4046.0,Yes,3,3.0,2.0,6,Yes
+E0618,29,Male,Research & Development,Research Director,Doctor,Single,4.0,6802.0,Yes,2,4.0,3.0,2,No
+E0330,39,Female,Research & Development,Research Director,Bachelor,Married,10.0,4325.0,Yes,4,1.0,3.0,1,Yes
+E0130,31,Female,Sales,Sales Representative,Doctor,Single,2.0,3887.0,Yes,1,2.0,1.0,0,No
+E0150,26,Female,Sales,Sales Executive,Doctor,Divorced,3.0,4180.0,No,3,3.0,2.0,1,No
+E0296,37,Female,Research & Development,Research Director,Master,Single,15.0,8425.0,No,3,3.0,1.0,6,No
+E0274,40,Male,Sales,Sales Manager,Doctor,Married,3.0,5834.0,No,2,2.0,1.0,1,No
+E0371,42,Male,Research & Development,Research Scientist,Master,Married,15.0,7830.0,No,3,1.0,2.0,2,No
+E0316,50,Female,Research & Development,Research Scientist,College,Divorced,10.0,7118.0,No,1,2.0,3.0,3,No
+E0287,42,Female,Research & Development,Laboratory Technician,Bachelor,Divorced,22.0,,No,3,1.0,2.0,4,No
+E0355,44,Male,Finance,Accountant,Bachelor,Single,3.0,3977.0,No,4,4.0,3.0,6,No
+E0314,38,Male,Research & Development,Research Director,Below College,Single,4.0,6541.0,No,3,4.0,3.0,0,No
+E0266,42,Male,Human Resources,HR Manager,Bachelor,Single,15.0,7449.0,Yes,1,4.0,2.0,0,No
+E0278,48,Male,IT,Software Engineer,Doctor,Single,26.0,10287.0,No,1,4.0,1.0,5,No
+E0645,23,Male,Human Resources,HR Manager,College,Divorced,0.0,1200.0,No,2,4.0,4.0,5,No
+E0203,38,Male,Research & Development,Research Director,College,Divorced,5.0,7034.0,No,3,4.0,2.0,4,No
+E0083,39,Female,IT,Systems Analyst,College,Divorced,17.0,8262.0,Yes,3,1.0,3.0,2,Yes
+E0384,35,Female,Sales,Sales Manager,Doctor,Married,5.0,6305.0,Yes,1,4.0,2.0,1,No
+E0208,47,Male,Finance,Accountant,College,Single,6.0,5056.0,Yes,4,4.0,3.0,4,No
+E0497,26,Female,Sales,Sales Executive,College,Single,3.0,5034.0,No,3,3.0,1.0,0,No
+E0032,38,Male,IT,Software Engineer,Doctor,Married,13.0,7253.0,No,3,4.0,4.0,5,No
+E0540,43,Male,Human Resources,HR Specialist,College,Single,5.0,5128.0,No,3,4.0,4.0,3,No
+E0548,40,Female,Research & Development,,Below College,Married,9.0,4939.0,No,1,3.0,2.0,0,No
+E0218,31,Female,Research & Development,Research Director,College,Single,3.0,5224.0,No,1,1.0,3.0,1,No
+E0927,48,Male,Research & Development,Research Director,Below College,Married,2.0,4396.0,No,2,3.0,2.0,0,No
+E0256,30,Female,Human Resources,HR Specialist,Master,Divorced,0.0,1754.0,No,3,2.0,1.0,0,No
+E0608,31,Male,IT,IT Support,Below College,Married,4.0,5481.0,Yes,1,,4.0,3,No
+E0332,25,Female,Research & Development,Research Director,Below College,Married,0.0,3443.0,Yes,4,1.0,1.0,0,Yes
+E0089,32,Female,IT,Systems Analyst,Doctor,Single,6.0,7642.0,No,2,1.0,4.0,6,No
+E0133,41,Female,Research & Development,Laboratory Technician,Bachelor,Married,22.0,5536.0,No,1,4.0,2.0,5,No
+E0828,18,Female,Finance,Finance Manager,Master,Married,0.0,2572.0,Yes,4,3.0,,6,Yes
+E0475,48,Male,IT,Software Engineer,Master,Divorced,2.0,3904.0,No,1,3.0,4.0,3,No
+E0850,23,Male,Sales,Sales Executive,Master,Married,2.0,4457.0,No,1,1.0,4.0,5,No
+E0100,40,Female,Research & Development,Research Scientist,Below College,Single,19.0,8336.0,Yes,2,4.0,1.0,5,No
+E0685,36,Female,Sales,Sales Manager,College,Divorced,4.0,4051.0,Yes,1,3.0,2.0,3,Yes
+E0763,38,Male,Finance,Financial Analyst,Master,Single,7.0,6491.0,Yes,4,2.0,3.0,4,No
+E0662,54,Female,IT,Software Engineer,Doctor,Single,3.0,6041.0,No,4,4.0,1.0,4,No
+E0118,41,Male,IT,Software Engineer,Bachelor,Single,15.0,7727.0,No,3,3.0,1.0,6,No
+E0491,18,Male,Sales,Sales Executive,Master,Divorced,0.0,2942.0,Yes,2,4.0,1.0,2,No
+E0667,29,Male,Research & Development,Laboratory Technician,Below College,Married,1.0,4384.0,No,3,2.0,1.0,6,No
+E0181,22,Male,Sales,Sales Representative,Bachelor,Married,3.0,5736.0,No,2,1.0,4.0,6,Yes
+E0765,37,Female,Research & Development,Laboratory Technician,Master,Married,11.0,6150.0,No,4,4.0,1.0,0,No
+E0900,48,Female,Research & Development,Laboratory Technician,College,Married,0.0,4988.0,No,1,3.0,4.0,4,Yes
+E0583,25,Male,Research & Development,Research Director,College,Married,2.0,3776.0,No,2,2.0,2.0,1,No
+E0758,42,Female,Human Resources,HR Manager,Below College,Divorced,13.0,7871.0,Yes,1,4.0,1.0,1,Yes
+E0531,29,Male,Research & Development,Laboratory Technician,Below College,Married,1.0,5173.0,No,4,1.0,4.0,2,Yes
+E0714,33,Male,IT,IT Support,Bachelor,Divorced,7.0,5498.0,No,1,4.0,3.0,2,No
+E0501,35,Female,Research & Development,Research Director,Below College,Married,12.0,4513.0,No,4,2.0,4.0,1,No
+E0708,40,Male,Human Resources,HR Specialist,Below College,Married,2.0,4911.0,No,1,2.0,3.0,6,No
+E0386,52,Female,Research & Development,Research Scientist,Master,Single,27.0,9110.0,Yes,4,1.0,3.0,3,Yes
+E0185,31,Female,Finance,Financial Analyst,Below College,Single,13.0,5937.0,Yes,2,1.0,1.0,6,Yes
+E0352,25,Female,Sales,Sales Executive,College,Married,3.0,7356.0,No,1,3.0,3.0,4,No
+E0723,49,Male,Human Resources,HR Specialist,College,Single,15.0,4430.0,Yes,2,4.0,4.0,4,No
+E0847,28,Female,Research & Development,Laboratory Technician,Master,Single,4.0,7299.0,No,2,3.0,4.0,4,No
+E0899,38,Male,Human Resources,HR Manager,Doctor,Married,18.0,6572.0,No,3,2.0,1.0,3,Yes
+E0476,34,Female,Research & Development,Research Scientist,Below College,Married,14.0,7649.0,No,2,1.0,2.0,6,Yes
+E0401,60,Female,Human Resources,HR Manager,Bachelor,Single,27.0,12272.0,No,4,2.0,3.0,2,No
+E0761,18,Female,IT,Software Engineer,Bachelor,Married,0.0,5918.0,No,3,4.0,2.0,0,No
+E0104,48,Male,Sales,Sales Executive,Master,Married,28.0,12253.0,No,3,4.0,1.0,6,No
+E0212,33,Male,Research & Development,Research Scientist,College,Single,7.0,3184.0,Yes,3,3.0,2.0,0,No
+E0916,33,Female,Sales,Sales Manager,Master,Single,2.0,5839.0,No,3,2.0,4.0,2,No
+E0509,33,Female,Sales,Sales Executive,College,Divorced,6.0,5111.0,No,1,2.0,1.0,6,No
+E0872,42,Female,IT,IT Support,College,Married,9.0,7178.0,Yes,1,3.0,1.0,6,Yes
+E0786,29,Male,Finance,Financial Analyst,Master,Married,0.0,4722.0,No,4,2.0,1.0,0,No
+E0436,42,Female,Research & Development,Laboratory Technician,Doctor,Single,6.0,4967.0,No,1,1.0,1.0,1,No
+E0543,26,Male,Sales,Sales Manager,Doctor,Single,5.0,5507.0,No,3,4.0,1.0,1,Yes
+E0699,35,Male,Research & Development,Research Scientist,Master,Divorced,5.0,6156.0,No,1,4.0,2.0,0,No
+E0073,21,Male,Sales,Sales Manager,College,Married,3.0,5196.0,No,4,1.0,2.0,5,No
+E0768,43,Female,Research & Development,Laboratory Technician,Doctor,Divorced,5.0,7977.0,Yes,1,3.0,2.0,1,No
+E0343,23,Male,Research & Development,Laboratory Technician,Doctor,Single,0.0,5806.0,Yes,4,1.0,2.0,4,No
+E0571,27,Male,Sales,Sales Manager,Below College,Single,4.0,6646.0,Yes,1,1.0,1.0,5,No
+E0705,36,Female,IT,Systems Analyst,College,Married,6.0,5820.0,No,2,2.0,2.0,0,Yes
+E0733,38,Male,Research & Development,Research Scientist,Below College,Single,1.0,4017.0,Yes,1,2.0,3.0,5,No
+E0732,31,Male,Sales,,Doctor,Married,0.0,5014.0,No,3,2.0,4.0,2,No
+E0649,33,Female,Research & Development,Research Scientist,Master,Single,6.0,5568.0,No,3,3.0,3.0,4,No
+E0148,47,Male,Sales,Sales Executive,Doctor,Married,8.0,4117.0,No,3,4.0,3.0,0,No
+E0067,40,Male,Research & Development,Research Director,Master,Divorced,8.0,5060.0,No,1,3.0,3.0,2,Yes
+E0180,35,Male,IT,Software Engineer,College,Divorced,10.0,4163.0,No,4,1.0,3.0,2,No
+E0425,18,Female,Research & Development,Research Director,Below College,Married,0.0,3039.0,No,1,3.0,4.0,2,No
+E0346,56,Female,Research & Development,Research Director,Doctor,Married,9.0,4188.0,No,2,1.0,1.0,0,No
+E0922,38,Male,Human Resources,HR Manager,College,Divorced,8.0,6979.0,No,2,3.0,3.0,4,No
+E0222,44,Male,Sales,,College,Single,14.0,5400.0,Yes,1,1.0,4.0,1,Yes
+E0103,32,Female,Research & Development,Research Director,Doctor,Divorced,9.0,,No,1,4.0,1.0,5,No
+E0026,38,Female,IT,IT Support,Bachelor,Single,13.0,6812.0,No,1,4.0,3.0,6,No
+E0257,25,Female,Research & Development,Research Director,Bachelor,Divorced,1.0,3930.0,Yes,2,3.0,3.0,5,No
+E0884,32,Male,Research & Development,Laboratory Technician,Bachelor,Single,14.0,7703.0,Yes,3,1.0,2.0,6,No
+E0673,30,Female,Finance,Financial Analyst,Below College,Divorced,12.0,5099.0,No,1,1.0,2.0,4,No
+E0375,33,Female,IT,Software Engineer,Bachelor,Married,3.0,7132.0,No,2,2.0,2.0,5,Yes
+E0588,39,Female,Research & Development,Research Director,Bachelor,Married,9.0,5803.0,No,1,1.0,1.0,3,No
+E0224,45,Male,IT,IT Support,Bachelor,Divorced,0.0,5529.0,No,1,2.0,1.0,5,No
+E0237,33,Female,Finance,Financial Analyst,Master,Married,1.0,5861.0,No,4,3.0,4.0,5,Yes
+E0970,48,Female,Research & Development,Laboratory Technician,Below College,Divorced,14.0,9388.0,No,2,1.0,2.0,4,No
+E0173,48,Male,Sales,Sales Executive,Doctor,Married,14.0,7873.0,No,1,4.0,3.0,1,No
+E0607,18,Female,Finance,Financial Analyst,Master,Divorced,0.0,4750.0,No,3,4.0,4.0,5,No
+E0772,36,Male,IT,Systems Analyst,Master,Divorced,0.0,4935.0,No,2,2.0,4.0,2,Yes
+E0297,44,Male,IT,Systems Analyst,Master,Single,25.0,10505.0,Yes,4,1.0,3.0,3,No
+E0876,41,Male,Sales,Sales Manager,Doctor,Divorced,15.0,7964.0,No,2,1.0,3.0,5,No
+E0758,42,Female,Human Resources,HR Manager,Below College,Divorced,13.0,7871.0,Yes,1,4.0,1.0,1,Yes
+E0896,46,Female,Research & Development,Research Director,Doctor,Divorced,27.0,9716.0,Yes,2,2.0,4.0,5,No
+E0788,31,Male,Research & Development,Laboratory Technician,Below College,Divorced,9.0,5633.0,No,3,4.0,2.0,4,Yes
+E0864,50,Male,IT,Systems Analyst,Master,Divorced,30.0,9669.0,No,2,2.0,1.0,6,No
+E0331,20,Female,Sales,Sales Representative,Below College,Married,2.0,4931.0,No,4,2.0,4.0,0,No
+E0935,46,Female,Research & Development,Research Director,College,Divorced,6.0,5311.0,No,4,3.0,1.0,6,No
+E0885,34,Female,IT,IT Support,Below College,Single,4.0,5597.0,No,2,3.0,2.0,0,No
+E0721,51,Female,Human Resources,HR Specialist,Bachelor,Married,10.0,6138.0,No,2,4.0,2.0,5,No
+E0683,46,Male,Research & Development,Research Scientist,College,Divorced,,9396.0,Yes,4,1.0,2.0,4,No
+E0472,37,Female,Sales,Sales Representative,College,Divorced,0.0,5025.0,No,2,2.0,1.0,4,No
+E0381,33,Male,Human Resources,HR Manager,Bachelor,Married,2.0,5730.0,Yes,1,2.0,3.0,2,No
+E0703,33,Female,IT,IT Support,Below College,Single,14.0,5454.0,No,1,4.0,2.0,3,No
+E0227,44,Male,Sales,Sales Representative,Below College,Divorced,12.0,7160.0,No,2,4.0,4.0,6,No
+E0184,38,Male,Research & Development,Research Director,Below College,Married,6.0,6677.0,No,1,1.0,1.0,1,No
+E0244,26,Female,Sales,Sales Executive,College,Divorced,0.0,2610.0,Yes,2,1.0,1.0,0,No
+E0766,21,Male,Human Resources,HR Specialist,College,Married,3.0,3692.0,No,3,1.0,1.0,5,No
+E0248,38,Female,Finance,Accountant,Below College,Divorced,12.0,7554.0,Yes,4,4.0,3.0,5,No
+E0516,28,Male,Finance,Financial Analyst,Master,Married,5.0,4753.0,No,2,4.0,4.0,2,No
+E0360,39,Male,IT,Software Engineer,Bachelor,Divorced,11.0,5834.0,No,3,4.0,1.0,3,No
+E0676,41,Female,IT,,Master,Married,11.0,5416.0,Yes,1,2.0,,5,Yes
+E0725,26,Male,Finance,Accountant,Bachelor,Divorced,3.0,5675.0,No,3,1.0,3.0,0,No
+E0659,47,Male,Human Resources,HR Specialist,Bachelor,Single,11.0,4846.0,Yes,4,1.0,3.0,5,No
+E0566,40,Female,Sales,Sales Representative,Doctor,Divorced,6.0,3025.0,No,4,1.0,2.0,4,No
+E0600,45,Female,Human Resources,HR Manager,Below College,Single,11.0,6082.0,No,1,3.0,4.0,2,Yes
+E0644,18,Male,Research & Development,Research Scientist,Doctor,Single,0.0,2847.0,No,3,3.0,1.0,5,Yes
+E0350,30,Female,Sales,Sales Representative,Bachelor,Divorced,5.0,3870.0,No,2,4.0,3.0,1,No
+E0747,39,Male,Human Resources,HR Manager,College,Single,14.0,9180.0,No,1,4.0,,5,No
+E0197,28,Male,Finance,Financial Analyst,Below College,Single,10.0,6830.0,No,4,1.0,3.0,1,No
+E0533,46,Female,Finance,Financial Analyst,College,Divorced,13.0,5974.0,No,2,3.0,2.0,4,No
+E0597,41,Male,Sales,Sales Executive,Doctor,Single,14.0,7986.0,Yes,4,3.0,1.0,3,No
+E0931,33,Female,Sales,Sales Manager,Doctor,Single,8.0,6128.0,Yes,4,3.0,1.0,5,No
+E0762,43,Female,IT,Software Engineer,Doctor,Single,5.0,5665.0,No,1,2.0,4.0,4,No
+E0127,34,Female,Research & Development,Research Director,College,Married,4.0,5528.0,No,2,4.0,2.0,0,No
+E0930,21,Female,IT,Software Engineer,Doctor,Married,0.0,4538.0,No,1,2.0,3.0,5,No
+E0560,22,Female,IT,Systems Analyst,College,Divorced,1.0,5516.0,Yes,1,3.0,3.0,1,Yes
+E0602,38,Male,Human Resources,HR Manager,Doctor,Divorced,15.0,7929.0,No,1,1.0,2.0,1,No
+E0553,18,Female,IT,IT Support,Doctor,Single,0.0,6419.0,Yes,3,4.0,2.0,6,No
+E0902,33,Male,Human Resources,HR Manager,Master,Single,10.0,7073.0,No,2,2.0,4.0,3,No
+E0892,32,Male,IT,Systems Analyst,College,Single,0.0,2594.0,No,2,3.0,,6,No
+E0757,28,Male,IT,Software Engineer,Below College,Single,10.0,3236.0,No,3,2.0,1.0,1,No
+E0836,58,Male,IT,Software Engineer,Below College,Married,33.0,10874.0,Yes,2,3.0,1.0,5,No
+E0030,36,Male,Research & Development,Research Scientist,Bachelor,Single,13.0,,No,4,1.0,1.0,4,No
+E0108,47,Male,Research & Development,Research Scientist,Master,Married,9.0,6728.0,No,4,3.0,2.0,2,No
+E0568,39,Male,Research & Development,Research Scientist,Below College,Divorced,16.0,6282.0,No,1,3.0,1.0,4,No
+E0858,28,Female,Human Resources,HR Manager,College,Divorced,0.0,4323.0,No,2,4.0,1.0,0,No
+E0963,33,Female,IT,Systems Analyst,Bachelor,Divorced,7.0,5736.0,No,3,4.0,1.0,6,No
+E0334,36,Male,Sales,Sales Representative,Doctor,Single,11.0,6959.0,Yes,4,4.0,1.0,6,No
+E0895,34,Male,Research & Development,Research Director,Below College,Divorced,7.0,9003.0,Yes,1,4.0,1.0,1,Yes
+E0311,30,Female,Finance,Finance Manager,Bachelor,Single,0.0,3292.0,No,4,2.0,2.0,2,No
+E0749,34,Female,IT,IT Support,Bachelor,Single,,4661.0,No,2,3.0,3.0,1,No
+E0454,25,Female,Human Resources,HR Specialist,Below College,Divorced,6.0,4519.0,No,1,1.0,4.0,6,No
+E0336,38,Female,Sales,Sales Manager,Doctor,Divorced,11.0,7197.0,No,4,3.0,4.0,5,Yes
+E0050,53,Male,Research & Development,Research Scientist,Below College,Single,4.0,4611.0,Yes,1,4.0,3.0,2,No
+E0519,29,Male,Sales,Sales Manager,Below College,Married,7.0,5101.0,No,4,4.0,3.0,4,No
+E0074,57,Male,Sales,,Master,Married,9.0,7670.0,No,2,2.0,4.0,6,No
+E0347,41,Female,Research & Development,Laboratory Technician,Bachelor,Single,22.0,9952.0,Yes,1,1.0,4.0,6,No
+E0914,33,Male,Sales,Sales Executive,College,Single,1.0,4236.0,Yes,3,1.0,3.0,6,No
+E0601,27,Male,IT,IT Support,College,Married,0.0,5070.0,No,4,4.0,1.0,1,No
+E0307,37,Female,Sales,Sales Executive,Bachelor,Single,14.0,6098.0,No,3,3.0,2.0,2,No
+E0397,47,Female,Sales,Sales Representative,Master,Divorced,8.0,4647.0,Yes,4,3.0,1.0,6,No
+E0140,38,Male,Research & Development,Research Director,Doctor,Divorced,,3888.0,No,1,1.0,4.0,6,No
+E0435,36,Female,Sales,Sales Executive,Below College,Divorced,9.0,7070.0,Yes,2,1.0,2.0,6,No
+E0552,36,Female,IT,IT Support,Bachelor,Married,4.0,6015.0,No,2,1.0,2.0,4,No
+E0575,40,Female,Sales,Sales Executive,Bachelor,Married,1.0,3772.0,Yes,4,3.0,1.0,0,No
+E0075,31,Female,IT,Systems Analyst,College,Single,3.0,4422.0,Yes,4,2.0,4.0,5,No
+E0060,34,Female,Human Resources,HR Manager,Bachelor,Divorced,10.0,6939.0,Yes,3,2.0,2.0,3,No
+E0784,45,Female,Sales,Sales Representative,Bachelor,Married,10.0,5474.0,No,2,2.0,2.0,2,No
+E0445,34,Male,IT,IT Support,Doctor,Single,2.0,5092.0,No,3,2.0,3.0,5,No
+E0429,33,Male,Finance,Financial Analyst,Bachelor,Single,0.0,,Yes,3,3.0,4.0,3,Yes
+E0706,35,Male,Research & Development,,Bachelor,Divorced,7.0,6712.0,No,3,4.0,2.0,0,No
+E0534,31,Male,Sales,Sales Representative,Master,Divorced,1.0,4239.0,No,2,4.0,2.0,0,No
+E0450,39,Male,IT,IT Support,Doctor,Married,19.0,9295.0,Yes,4,2.0,1.0,1,No
+E0246,40,Male,Sales,Sales Executive,Below College,Divorced,16.0,8928.0,No,1,4.0,4.0,4,Yes
+E0322,31,Female,Research & Development,Research Director,Below College,Married,12.0,6217.0,Yes,2,3.0,4.0,0,No
+E0881,37,Female,Research & Development,Laboratory Technician,Master,Single,17.0,5351.0,No,4,3.0,4.0,4,No
+E0382,44,Female,Sales,Sales Manager,Below College,Single,1.0,3873.0,No,3,4.0,2.0,0,No
+E0312,45,Female,Research & Development,Research Scientist,College,Divorced,7.0,6163.0,No,2,,4.0,1,No
+E0120,23,Female,IT,Systems Analyst,College,Single,4.0,4664.0,No,4,3.0,1.0,3,No
+E0420,48,Male,Research & Development,Laboratory Technician,Below College,Single,5.0,5508.0,Yes,2,2.0,2.0,1,No
+E0658,32,Female,Sales,Sales Representative,Bachelor,Divorced,1.0,4329.0,No,1,1.0,2.0,5,Yes
+E0459,46,Female,Research & Development,Research Director,Bachelor,Single,4.0,8201.0,No,1,1.0,3.0,1,No
+E0323,33,Male,IT,Software Engineer,Master,Divorced,13.0,7950.0,No,1,2.0,1.0,0,No
+E0040,34,Male,Research & Development,Laboratory Technician,Master,Married,16.0,9554.0,No,1,1.0,3.0,6,No
+E0252,29,Male,Research & Development,Laboratory Technician,College,Divorced,6.0,5502.0,No,1,2.0,4.0,2,No
+E0041,36,Male,Research & Development,Research Director,Doctor,Married,17.0,10968.0,No,1,1.0,4.0,4,Yes
+E0473,35,Female,Research & Development,Research Director,Below College,Married,8.0,7843.0,No,4,4.0,4.0,4,No
+E0879,34,Female,IT,Systems Analyst,College,Single,6.0,6265.0,No,2,3.0,1.0,2,No
+E0918,49,Male,Research & Development,Research Scientist,Doctor,Single,27.0,12387.0,No,4,1.0,1.0,1,No
+E0496,25,Female,Sales,Sales Executive,Master,Divorced,2.0,3802.0,No,2,2.0,2.0,6,No
+E0051,21,Female,Research & Development,Research Director,Below College,Single,2.0,7347.0,No,3,2.0,1.0,1,No
+E0483,23,Male,Research & Development,Laboratory Technician,Master,Married,1.0,2421.0,No,3,3.0,4.0,6,No
+E0638,25,Female,Research & Development,Research Scientist,Below College,Single,4.0,2519.0,No,1,3.0,4.0,0,No
+E0624,32,Female,Sales,Sales Executive,Bachelor,Divorced,13.0,9539.0,Yes,1,4.0,,6,No
+E0421,39,Female,Research & Development,Laboratory Technician,College,Married,4.0,5462.0,Yes,4,4.0,2.0,6,No
+E0261,36,Male,IT,Systems Analyst,Below College,Divorced,2.0,3633.0,No,4,3.0,1.0,2,Yes
+E0422,29,Male,Sales,Sales Manager,Master,Single,1.0,5210.0,No,2,4.0,3.0,4,No
+E0221,31,Female,IT,IT Support,Master,Divorced,3.0,7476.0,No,3,3.0,1.0,0,No
+E0526,50,Male,Human Resources,HR Manager,Below College,Single,26.0,8137.0,Yes,2,4.0,,0,No
+E0121,36,Female,Sales,Sales Representative,College,Single,17.0,8340.0,Yes,1,1.0,1.0,0,No
+E0736,35,Female,Finance,Financial Analyst,Bachelor,Married,,2496.0,Yes,3,4.0,4.0,2,No
+E0079,46,Female,Research & Development,Research Director,Master,Married,22.0,9255.0,Yes,4,1.0,1.0,6,Yes
+E0663,50,Male,Research & Development,Research Scientist,College,Married,29.0,,No,2,2.0,1.0,4,No
+E0463,38,Female,IT,IT Support,Master,Single,19.0,8173.0,No,3,1.0,4.0,5,No
+E0988,38,Female,Research & Development,Research Director,Below College,Single,9.0,5919.0,No,3,2.0,3.0,2,No
+E0207,46,Male,IT,IT Support,Below College,Divorced,20.0,9712.0,No,3,4.0,1.0,2,No
+E0987,36,Male,Research & Development,Laboratory Technician,College,Divorced,13.0,10021.0,No,4,2.0,3.0,6,No
+E0247,31,Female,Sales,Sales Representative,Bachelor,Divorced,11.0,5814.0,No,3,2.0,4.0,3,No
+E0719,23,Female,Research & Development,Laboratory Technician,Master,Single,2.0,3164.0,Yes,2,3.0,,1,Yes
+E0514,28,Male,Human Resources,HR Manager,Doctor,Divorced,4.0,6888.0,Yes,4,4.0,3.0,2,Yes
+E0557,30,Female,Human Resources,HR Specialist,Master,Single,1.0,5219.0,No,1,4.0,4.0,1,No
+E0458,32,Male,Sales,Sales Manager,Bachelor,Single,13.0,8104.0,No,3,4.0,3.0,3,No
+E0199,25,Female,IT,Software Engineer,College,Married,1.0,4135.0,No,1,3.0,1.0,0,No
+E0390,47,Male,IT,IT Support,Doctor,Married,,9966.0,No,2,2.0,3.0,3,No
+E0977,35,Female,Research & Development,Research Scientist,Doctor,Married,11.0,5446.0,No,4,4.0,4.0,5,No
+E0321,31,Female,Human Resources,HR Manager,College,Single,9.0,7042.0,Yes,4,3.0,1.0,1,No
+E0684,34,Female,Sales,Sales Representative,Below College,Divorced,12.0,8265.0,No,1,1.0,1.0,6,No
+E0726,32,Male,IT,Systems Analyst,College,Single,4.0,5180.0,No,2,1.0,3.0,6,No
+E0551,33,Male,Research & Development,Research Scientist,Master,Divorced,0.0,6497.0,Yes,3,3.0,1.0,2,No
+E0550,43,Female,Human Resources,HR Manager,Bachelor,Single,10.0,5634.0,Yes,3,1.0,1.0,2,No
+E0809,31,Female,IT,IT Support,Below College,Single,9.0,8551.0,Yes,1,3.0,4.0,5,No
+E0273,41,Male,Research & Development,Research Director,Bachelor,Married,13.0,7051.0,No,4,2.0,1.0,0,No
+E0008,32,Female,Research & Development,Research Scientist,Bachelor,Divorced,8.0,4403.0,No,4,4.0,4.0,0,No
+E0325,49,Female,Finance,Financial Analyst,College,Married,29.0,9432.0,Yes,2,2.0,4.0,6,Yes
+E0908,54,Female,Research & Development,Laboratory Technician,Doctor,Married,5.0,5610.0,No,1,2.0,2.0,6,No
+E0636,36,Female,IT,Software Engineer,Below College,Divorced,2.0,7400.0,No,4,2.0,4.0,6,No
+E0517,35,Male,Research & Development,Research Scientist,Master,Married,11.0,5758.0,No,2,2.0,2.0,3,No
+E0764,45,Female,IT,IT Support,Below College,Divorced,20.0,9290.0,Yes,1,4.0,1.0,2,Yes
+E0917,36,Male,Human Resources,HR Manager,Doctor,Married,13.0,7415.0,Yes,3,3.0,3.0,5,No
+E0137,34,Female,IT,Systems Analyst,Below College,Divorced,8.0,8191.0,No,4,3.0,4.0,5,No
+E0132,35,Male,IT,Software Engineer,Doctor,Married,11.0,7338.0,No,3,1.0,1.0,2,No
+E0799,48,Male,Research & Development,Laboratory Technician,College,Single,12.0,8620.0,No,4,3.0,,0,No
+E0984,50,Female,Sales,Sales Representative,Doctor,Married,4.0,7012.0,No,1,1.0,2.0,5,No
+E0014,48,Female,Sales,Sales Manager,Below College,Single,2.0,4414.0,No,3,3.0,2.0,6,No
+E0455,48,Female,Sales,Sales Executive,Below College,Divorced,3.0,5379.0,No,3,1.0,3.0,5,No
+E0525,40,Male,Research & Development,Research Scientist,Master,Married,3.0,4900.0,Yes,3,1.0,3.0,3,No
+E0276,19,Female,Research & Development,Research Director,Below College,Married,1.0,4661.0,No,3,2.0,3.0,4,No
+E0471,38,Female,IT,IT Support,College,Divorced,16.0,7183.0,No,1,3.0,4.0,5,No
+E0691,35,Male,Research & Development,Research Director,College,Married,10.0,6356.0,No,1,3.0,3.0,2,No
+E0198,49,Female,Research & Development,Laboratory Technician,Below College,Married,16.0,5758.0,No,2,1.0,4.0,3,No
+E0584,22,Male,Research & Development,Research Scientist,Master,Married,1.0,3535.0,No,1,3.0,1.0,3,Yes
+E0813,28,Male,IT,Systems Analyst,Doctor,Divorced,7.0,6082.0,Yes,1,2.0,3.0,0,Yes
+E0124,36,Female,Sales,Sales Representative,Below College,Single,6.0,7172.0,Yes,4,1.0,1.0,2,No
+E0135,32,Male,Human Resources,HR Specialist,College,Married,12.0,8833.0,No,4,2.0,2.0,2,No
+E0856,48,Female,Sales,Sales Representative,Bachelor,Single,30.0,12579.0,No,3,1.0,4.0,2,No
+E0651,41,Male,Research & Development,Laboratory Technician,College,Single,11.0,6025.0,Yes,4,2.0,1.0,5,Yes
+E0606,40,Female,Sales,,Master,Divorced,18.0,5384.0,Yes,2,3.0,4.0,0,No
+E0013,22,Male,Sales,Sales Representative,College,Married,0.0,6542.0,No,4,1.0,3.0,4,No
+E0036,42,Male,Human Resources,HR Manager,Master,Single,15.0,5859.0,Yes,3,1.0,4.0,2,No
+E0477,23,Female,Finance,Finance Manager,Doctor,Single,0.0,2896.0,No,3,2.0,,1,Yes
+E0832,30,Female,Human Resources,HR Manager,Below College,Single,5.0,5082.0,No,4,3.0,1.0,1,No
+E0861,39,Female,Research & Development,Research Director,Master,Married,14.0,8861.0,No,2,4.0,3.0,5,No
+E0408,43,Female,IT,IT Support,Master,Married,1.0,5426.0,Yes,3,3.0,4.0,6,No
+E0823,32,Female,Sales,Sales Representative,College,Single,1.0,3860.0,No,4,3.0,3.0,5,No
+E0487,38,Female,Human Resources,HR Specialist,Below College,Single,1.0,3599.0,Yes,3,2.0,2.0,1,No
+E0821,32,Male,Sales,Sales Representative,Below College,Single,3.0,3936.0,Yes,2,4.0,2.0,0,No
+E0242,18,Female,Research & Development,Research Scientist,Master,Married,0.0,4545.0,No,4,2.0,3.0,4,No
+E0771,34,Female,Research & Development,Laboratory Technician,Below College,Married,9.0,8160.0,Yes,1,4.0,1.0,3,No
+E0894,54,Female,Human Resources,HR Specialist,Below College,Single,20.0,9644.0,No,2,4.0,1.0,4,No
+E0631,54,Male,IT,Software Engineer,Below College,Married,14.0,5828.0,No,4,,1.0,6,No
+E0619,38,Male,Sales,Sales Representative,Bachelor,Divorced,10.0,9198.0,Yes,1,1.0,3.0,0,Yes
+E0400,44,Male,IT,Software Engineer,Below College,Divorced,16.0,8124.0,Yes,4,2.0,4.0,2,No
+E0399,36,Male,Research & Development,Research Scientist,College,Single,5.0,6187.0,No,1,2.0,3.0,5,No
+E0924,39,Male,Research & Development,Research Director,Doctor,Divorced,0.0,3181.0,No,4,2.0,3.0,0,No
+E0910,36,Female,Sales,Sales Manager,Doctor,Divorced,8.0,,No,3,1.0,1.0,2,No
+E0049,47,Male,Sales,Sales Representative,Master,Single,19.0,9905.0,No,2,3.0,1.0,1,No
+E0077,26,Female,Sales,Sales Manager,Master,Married,4.0,5901.0,No,4,1.0,2.0,2,No
+E0834,38,Male,Research & Development,Research Scientist,Doctor,Single,19.0,7310.0,No,3,1.0,4.0,4,No
+E0701,39,Female,Research & Development,Research Director,Bachelor,Single,3.0,4028.0,No,4,1.0,4.0,5,No
+E0318,37,Male,Sales,Sales Representative,Bachelor,Divorced,16.0,6524.0,No,4,2.0,2.0,2,No
+E0417,48,Male,Research & Development,Research Scientist,Master,Single,17.0,6636.0,Yes,1,4.0,3.0,2,No
+E0283,46,Male,IT,IT Support,Bachelor,Single,14.0,7120.0,Yes,4,4.0,4.0,5,No
+E0520,18,Male,IT,Software Engineer,Doctor,Single,0.0,3172.0,No,3,3.0,1.0,0,No
+E0759,59,Male,Research & Development,Laboratory Technician,Doctor,Married,24.0,8581.0,No,4,4.0,3.0,0,No
+E0778,39,Female,Research & Development,Research Director,Master,Married,8.0,5759.0,Yes,4,1.0,1.0,3,No
+E0138,36,Male,Research & Development,Research Director,Bachelor,Single,7.0,7581.0,Yes,4,1.0,1.0,5,No
+E0740,36,Male,Research & Development,Research Director,Below College,Divorced,4.0,4840.0,No,2,3.0,2.0,1,Yes
+E0300,35,Male,Research & Development,Laboratory Technician,Below College,Divorced,4.0,4543.0,No,4,4.0,2.0,4,No
+E0038,38,Male,Research & Development,Laboratory Technician,College,Married,15.0,,No,4,4.0,1.0,5,No
+E0449,39,Female,Sales,Sales Representative,Master,Divorced,18.0,5981.0,No,4,1.0,1.0,4,No
+E0756,33,Female,Research & Development,Laboratory Technician,Master,Married,15.0,6707.0,Yes,4,3.0,4.0,4,No
+E0660,34,Male,Research & Development,Research Director,Doctor,Divorced,8.0,5979.0,No,4,4.0,1.0,5,No
+E0406,39,Female,Human Resources,HR Specialist,Below College,Divorced,12.0,5183.0,No,4,1.0,3.0,2,Yes
+E0442,40,Female,Research & Development,Laboratory Technician,College,Single,17.0,6821.0,No,3,1.0,1.0,0,Yes
+E0611,28,Male,Research & Development,Research Scientist,Below College,Married,2.0,5651.0,No,2,2.0,2.0,4,No
+E0536,20,Female,Sales,Sales Manager,Below College,Divorced,1.0,4815.0,No,1,2.0,,5,Yes
+E0774,26,Female,Sales,Sales Representative,Bachelor,Married,8.0,5943.0,No,4,3.0,4.0,1,No
+E0811,30,Female,Human Resources,HR Specialist,Doctor,Married,7.0,6820.0,No,3,2.0,1.0,3,No
+E0209,24,Female,Research & Development,Research Scientist,Master,Divorced,4.0,3797.0,Yes,4,2.0,1.0,2,No
+E0380,23,Female,Research & Development,Research Director,Bachelor,Single,2.0,4932.0,No,1,4.0,2.0,3,No
+E0781,32,Male,IT,IT Support,Master,Married,13.0,6045.0,Yes,3,2.0,2.0,3,No
+E0994,43,Male,Sales,Sales Representative,Doctor,Divorced,23.0,10947.0,No,2,4.0,3.0,6,No
+E0505,38,Male,Research & Development,Laboratory Technician,Doctor,Married,12.0,6728.0,No,4,2.0,1.0,1,No
+E0161,35,Female,Research & Development,Research Scientist,Bachelor,Married,12.0,,No,3,3.0,3.0,0,No
+E0280,27,Female,Research & Development,Research Director,Bachelor,Married,3.0,6118.0,No,3,2.0,3.0,3,No
+E0883,39,Female,IT,Software Engineer,College,Single,20.0,6569.0,No,4,3.0,3.0,4,No
+E0195,18,Male,IT,Software Engineer,College,Single,0.0,4438.0,Yes,3,3.0,,5,No
+E0845,45,Female,Finance,Accountant,College,Single,21.0,6934.0,No,4,3.0,4.0,0,No
+E0279,47,Male,Research & Development,Research Scientist,Master,Single,6.0,7980.0,No,2,3.0,2.0,6,No
+E0890,39,Male,IT,Systems Analyst,Doctor,Divorced,0.0,5902.0,No,3,1.0,1.0,4,No
+E0724,44,Male,Finance,Finance Manager,College,Single,0.0,5796.0,No,3,,2.0,5,No
+E0182,43,Male,Research & Development,Research Scientist,Bachelor,Divorced,22.0,8040.0,No,1,2.0,1.0,3,No
+E0941,48,Male,Research & Development,Research Director,Below College,Single,9.0,6953.0,No,4,2.0,1.0,0,No
+E0787,27,Male,Sales,Sales Representative,Doctor,Divorced,5.0,6487.0,No,3,4.0,1.0,4,No
+E0389,39,Male,Sales,Sales Representative,Doctor,Divorced,14.0,8717.0,No,2,1.0,4.0,6,No
+E0155,38,Female,Research & Development,Research Director,Below College,Married,0.0,6269.0,No,3,4.0,2.0,6,No
+E0579,49,Male,Research & Development,Laboratory Technician,Below College,Married,3.0,5140.0,Yes,1,1.0,3.0,3,No
+E0966,44,Female,Human Resources,HR Manager,Master,Married,6.0,6074.0,No,1,2.0,1.0,0,No
+E0720,24,Male,Finance,Financial Analyst,College,Single,0.0,3697.0,No,2,3.0,2.0,4,No
+E0754,22,Male,Research & Development,Laboratory Technician,Bachelor,Married,0.0,3373.0,Yes,3,2.0,1.0,3,No
+E0464,35,Male,Sales,Sales Executive,Bachelor,Married,12.0,11018.0,No,3,2.0,3.0,1,No
+E0460,33,Female,Sales,Sales Representative,Below College,Divorced,12.0,7852.0,Yes,2,3.0,2.0,3,No
+E0875,49,Female,Research & Development,Research Director,Doctor,Married,15.0,5873.0,No,1,1.0,3.0,2,Yes
+E0123,34,Female,Sales,Sales Manager,College,Married,9.0,6225.0,Yes,3,3.0,2.0,2,Yes
+E0196,33,Male,Research & Development,Research Scientist,College,Married,15.0,6043.0,No,2,3.0,1.0,2,No
+E0228,28,Male,Research & Development,Research Scientist,Below College,Divorced,4.0,,Yes,2,,3.0,2,No
+E0681,34,Male,Finance,Financial Analyst,College,Divorced,11.0,6810.0,No,3,3.0,2.0,1,No
+E0004,55,Female,Human Resources,HR Manager,College,Single,1.0,6885.0,No,2,2.0,2.0,0,No
+E0494,34,Female,Research & Development,Laboratory Technician,Bachelor,Married,7.0,6919.0,No,4,1.0,2.0,4,No
+E0489,28,Female,IT,Software Engineer,Master,Divorced,4.0,7663.0,No,2,4.0,1.0,0,No
+E0448,40,Female,Research & Development,Research Director,Bachelor,Divorced,11.0,5494.0,No,4,1.0,4.0,4,No
+E0348,42,Male,Human Resources,HR Specialist,Below College,Single,12.0,7323.0,No,1,2.0,1.0,6,No
+E0862,49,Female,Sales,Sales Manager,Doctor,Divorced,19.0,9255.0,No,1,2.0,2.0,2,No
+E0233,20,Female,Sales,Sales Representative,Master,Married,1.0,4010.0,No,4,2.0,1.0,3,No
+E0901,28,Male,Research & Development,Laboratory Technician,Below College,Married,3.0,5617.0,No,1,4.0,1.0,0,No
+E0521,37,Female,Sales,Sales Executive,College,Married,7.0,7150.0,No,3,1.0,1.0,2,Yes
+E0920,37,Male,Research & Development,Laboratory Technician,Master,Married,15.0,6021.0,Yes,2,4.0,1.0,1,No
+E0633,44,Female,Sales,Sales Representative,College,Single,5.0,5398.0,No,1,4.0,4.0,2,No
+E0271,40,Female,Sales,Sales Executive,Master,Single,8.0,6091.0,No,1,3.0,2.0,6,Yes
+E0373,22,Female,Research & Development,Research Director,Doctor,Married,0.0,5155.0,No,3,3.0,3.0,2,No
+E0802,35,Female,Human Resources,HR Manager,College,Divorced,5.0,5693.0,Yes,2,3.0,2.0,3,Yes
+E0909,39,Male,Sales,Sales Executive,Bachelor,Single,21.0,9505.0,No,2,4.0,1.0,2,No
+E0337,31,Female,Sales,Sales Executive,Master,Divorced,5.0,8186.0,Yes,3,4.0,3.0,1,No
+E0284,27,Female,Research & Development,Laboratory Technician,Doctor,Single,6.0,4785.0,No,1,1.0,3.0,4,No
+E0413,36,Female,Research & Development,Laboratory Technician,Master,Single,8.0,4954.0,No,2,4.0,1.0,5,No
+E0739,23,Female,Sales,Sales Executive,Bachelor,Married,5.0,5034.0,No,4,4.0,4.0,2,No
+E0790,47,Female,Sales,Sales Representative,Master,Divorced,6.0,5858.0,Yes,2,2.0,4.0,0,No
+E0009,42,Male,Research & Development,Laboratory Technician,Bachelor,Married,3.0,5979.0,No,3,2.0,1.0,2,No
+E0741,26,Male,Research & Development,Research Director,Bachelor,Divorced,3.0,3005.0,No,2,1.0,3.0,0,No
+E0484,29,Female,Sales,Sales Manager,Master,Married,1.0,5502.0,No,4,3.0,,4,No
+E0064,26,Male,IT,,Bachelor,Married,6.0,5809.0,Yes,3,3.0,2.0,6,No
+E0587,44,Female,Research & Development,Research Director,Bachelor,Single,13.0,5824.0,No,3,3.0,1.0,2,No
+E0648,36,Female,Research & Development,Research Director,Bachelor,Divorced,14.0,9437.0,No,2,4.0,2.0,6,Yes
+E0223,30,Female,Sales,Sales Representative,Doctor,Married,3.0,3758.0,No,1,2.0,1.0,4,No
+E0206,46,Female,IT,Systems Analyst,Bachelor,Married,15.0,5547.0,No,2,1.0,,0,No
+E0968,49,Female,IT,Systems Analyst,Doctor,Single,0.0,4171.0,No,4,4.0,3.0,5,Yes
+E0653,43,Male,Sales,Sales Representative,Below College,Divorced,11.0,5553.0,Yes,3,2.0,1.0,3,No
+E0623,56,Female,Research & Development,Laboratory Technician,College,Married,38.0,10038.0,No,1,3.0,1.0,4,No
+E0269,46,Female,Sales,Sales Representative,Master,Married,17.0,7530.0,No,3,2.0,1.0,5,No
+E0712,35,Male,Human Resources,HR Manager,Master,Single,11.0,8591.0,No,3,4.0,1.0,5,No
+E0045,34,Male,Sales,Sales Manager,Doctor,Divorced,15.0,4032.0,Yes,4,1.0,1.0,0,No
+E0153,28,Male,Research & Development,Research Director,Doctor,Married,5.0,5045.0,No,1,1.0,3.0,2,No
+E0755,36,Male,Finance,Finance Manager,Below College,Married,7.0,3808.0,No,4,4.0,1.0,3,No
+E0810,49,Male,Sales,Sales Manager,Doctor,Married,8.0,4591.0,No,1,2.0,2.0,6,Yes
+E0022,41,Female,Research & Development,Research Scientist,Doctor,Single,7.0,8005.0,No,4,2.0,1.0,0,No
+E0238,36,Male,Research & Development,Research Scientist,Master,Divorced,8.0,,No,1,4.0,4.0,4,No
+E0617,46,Male,Research & Development,Research Director,College,Single,4.0,6349.0,Yes,1,2.0,2.0,5,No
+E0582,47,Female,Research & Development,Research Director,Master,Married,1.0,5962.0,No,3,1.0,2.0,6,Yes
+E0863,37,Female,Research & Development,Research Director,Bachelor,Married,16.0,8734.0,Yes,3,3.0,1.0,4,No
+E0302,23,Female,Sales,Sales Representative,College,Married,5.0,5235.0,Yes,1,1.0,1.0,1,No
+E0211,30,Female,IT,IT Support,Below College,Single,3.0,5373.0,Yes,1,2.0,1.0,1,No
+E0418,23,Female,Research & Development,Laboratory Technician,College,Single,0.0,2409.0,No,1,2.0,2.0,6,No
+E0205,41,Male,Sales,Sales Manager,Master,Divorced,12.0,,Yes,4,1.0,4.0,1,Yes
+E0561,28,Male,Research & Development,Research Director,College,Married,9.0,3301.0,No,3,1.0,4.0,5,No
+E0974,43,Male,Research & Development,Research Director,Below College,Married,5.0,5122.0,Yes,2,1.0,1.0,6,No
+E0387,57,Female,Sales,Sales Representative,Master,Single,14.0,5388.0,No,4,3.0,1.0,5,No
+E0401,60,Female,Human Resources,HR Manager,Bachelor,Single,27.0,12272.0,No,4,2.0,3.0,2,No
+E0440,40,Male,Research & Development,Research Director,Doctor,Single,9.0,6062.0,No,3,4.0,1.0,0,No
+E0804,18,Female,Sales,Sales Representative,Bachelor,Married,0.0,4365.0,No,3,,4.0,1,No
+E0830,37,Male,Finance,Finance Manager,Doctor,Divorced,10.0,6170.0,No,2,4.0,3.0,0,No
+E0590,29,Male,Human Resources,HR Manager,Below College,Married,7.0,5444.0,No,2,4.0,3.0,2,No
+E0229,57,Male,Research & Development,Research Director,Below College,Single,0.0,5523.0,No,4,3.0,1.0,1,No
+E0796,22,Male,Finance,Finance Manager,Doctor,Divorced,1.0,3664.0,No,2,1.0,3.0,6,No
+E0084,24,Male,Sales,Sales Executive,Below College,Divorced,5.0,7140.0,No,3,1.0,1.0,5,No
+E0219,27,Female,Sales,Sales Representative,College,Divorced,3.0,3896.0,No,2,3.0,2.0,0,No
+E0411,33,Male,Research & Development,Laboratory Technician,Bachelor,Single,14.0,5740.0,No,3,1.0,2.0,1,No
+E0373,22,Female,Research & Development,Research Director,Doctor,Married,0.0,5155.0,No,3,3.0,3.0,2,No
+E0388,29,Female,Research & Development,Research Scientist,Bachelor,Divorced,6.0,2961.0,Yes,2,4.0,2.0,4,No
+E0012,27,Female,IT,Systems Analyst,Doctor,Single,9.0,3626.0,Yes,1,2.0,3.0,2,No
+E0665,43,Male,Research & Development,Research Director,Bachelor,Divorced,14.0,7665.0,Yes,2,,4.0,2,No
+E0794,45,Male,Finance,Financial Analyst,College,Married,3.0,5288.0,No,3,4.0,4.0,3,Yes
+E0465,27,Female,Sales,Sales Manager,Doctor,Divorced,3.0,2485.0,Yes,4,4.0,3.0,4,No
+E0391,48,Male,Research & Development,Research Scientist,Bachelor,Divorced,24.0,9143.0,No,4,3.0,4.0,1,No
+E0686,37,Male,Research & Development,Research Scientist,College,Single,3.0,5667.0,No,2,4.0,3.0,1,No
+E0451,38,Male,IT,,Bachelor,Single,1.0,2095.0,No,1,3.0,2.0,4,No
+E0953,34,Female,Sales,Sales Representative,Doctor,Single,6.0,4562.0,Yes,3,3.0,4.0,4,No
+E0806,33,Male,Research & Development,Laboratory Technician,College,Divorced,12.0,3693.0,No,1,2.0,2.0,0,No
+E0887,34,Female,Finance,Finance Manager,Bachelor,Married,,6843.0,No,1,1.0,4.0,3,No
+E0655,37,Female,Research & Development,Research Director,Below College,Single,0.0,6098.0,Yes,1,2.0,4.0,4,No
+E0372,23,Female,IT,Systems Analyst,Bachelor,Divorced,5.0,7132.0,No,3,4.0,1.0,5,No
+E0670,33,Male,IT,Systems Analyst,College,Married,12.0,6749.0,Yes,4,1.0,4.0,2,Yes
+E0827,42,Female,Research & Development,Research Director,College,Married,6.0,5188.0,Yes,3,,2.0,4,No
+E0727,51,Female,Finance,Finance Manager,Master,Married,14.0,9480.0,No,3,1.0,4.0,6,Yes
+E0508,18,Male,Sales,Sales Representative,Bachelor,Married,0.0,5781.0,Yes,1,2.0,2.0,2,Yes
+E0610,33,Male,IT,IT Support,Bachelor,Married,12.0,7059.0,No,1,1.0,2.0,2,No
+E0028,25,Female,Sales,Sales Manager,College,Single,3.0,4571.0,Yes,3,4.0,4.0,4,No
+E0482,30,Female,IT,Software Engineer,Bachelor,Single,11.0,8943.0,No,2,4.0,2.0,1,No
+E0113,27,Female,IT,Systems Analyst,Doctor,Married,8.0,4662.0,No,3,2.0,4.0,6,No
+E0675,40,Female,Sales,Sales Representative,Doctor,Single,11.0,9033.0,No,3,1.0,3.0,5,No
+E0495,46,Female,Research & Development,Laboratory Technician,College,Single,24.0,10000.0,No,2,1.0,3.0,5,No
+E0921,18,Male,IT,Systems Analyst,Below College,Married,0.0,4244.0,Yes,2,4.0,2.0,5,Yes
+E0262,36,Male,Finance,Financial Analyst,Master,Divorced,12.0,10455.0,No,3,1.0,1.0,4,No
+E0769,41,Male,Research & Development,Laboratory Technician,College,Single,23.0,9211.0,Yes,1,3.0,4.0,6,No
+E0403,30,Male,Sales,Sales Representative,Bachelor,Married,5.0,5121.0,No,2,2.0,3.0,4,No
+E0891,40,Male,Finance,Accountant,Below College,Single,0.0,5599.0,No,4,1.0,3.0,2,Yes
+E0214,39,Female,Sales,Sales Manager,Master,Single,7.0,6533.0,No,2,4.0,4.0,5,No
+E0070,41,Male,Sales,Sales Representative,Doctor,Married,6.0,6095.0,No,2,4.0,4.0,2,No
+E0593,32,Male,Sales,Sales Executive,Bachelor,Divorced,3.0,3707.0,Yes,4,3.0,2.0,2,Yes
+E0729,35,Female,IT,Software Engineer,Doctor,Married,,6069.0,No,3,1.0,2.0,1,No
+E0395,53,Female,Research & Development,Research Director,Doctor,Married,11.0,6168.0,Yes,1,1.0,3.0,2,No
+E0295,46,Female,Research & Development,Research Scientist,Below College,Single,3.0,3967.0,Yes,4,,2.0,0,Yes
+E0174,29,Female,Sales,Sales Manager,Master,Married,6.0,4490.0,Yes,2,1.0,1.0,5,No
+E0569,27,Female,Sales,Sales Manager,College,Divorced,7.0,4648.0,Yes,1,2.0,1.0,0,No
+E0986,50,Female,Research & Development,Laboratory Technician,Master,Married,0.0,4623.0,No,4,3.0,2.0,5,No
+E0107,42,Male,Sales,Sales Representative,College,Divorced,24.0,8696.0,Yes,4,4.0,3.0,1,No
+E0428,23,Female,Human Resources,HR Specialist,College,Married,0.0,6000.0,Yes,4,2.0,1.0,2,No
+E0627,28,Female,Research & Development,Research Director,Master,Single,8.0,5841.0,No,3,2.0,2.0,5,No
+E0838,25,Male,Finance,Financial Analyst,Bachelor,Divorced,6.0,7474.0,No,2,4.0,2.0,6,Yes
+E0162,30,Female,IT,Software Engineer,Bachelor,Married,10.0,3349.0,No,1,2.0,4.0,5,No
+E0217,40,Male,Research & Development,Research Scientist,Doctor,Married,16.0,5763.0,No,3,1.0,2.0,0,No
+E0029,23,Female,Sales,Sales Executive,Below College,Divorced,0.0,4985.0,Yes,3,1.0,3.0,4,No
+E0366,32,Female,IT,Systems Analyst,Bachelor,Single,8.0,5933.0,No,4,3.0,4.0,5,No
+E0678,29,Male,IT,Systems Analyst,Doctor,Married,8.0,3649.0,Yes,1,1.0,3.0,6,No
+E0589,43,Female,IT,IT Support,Master,Married,,9508.0,No,4,3.0,1.0,3,No
+E0580,30,Male,Sales,Sales Manager,Doctor,Single,5.0,7045.0,No,3,3.0,2.0,3,No
+E0409,37,Female,Research & Development,Research Scientist,Master,Divorced,17.0,6997.0,Yes,1,1.0,3.0,0,No
+E0510,35,Female,Research & Development,Research Director,Bachelor,Single,1.0,4541.0,Yes,3,4.0,4.0,5,No
+E0668,45,Male,Research & Development,Laboratory Technician,Doctor,Single,24.0,10893.0,No,1,1.0,2.0,4,No
+E0467,31,Female,Research & Development,Research Scientist,Doctor,Married,1.0,5274.0,No,3,4.0,4.0,4,No
+E0780,35,Male,IT,Software Engineer,Bachelor,Married,15.0,9273.0,No,1,2.0,4.0,2,No
+E0367,32,Female,Sales,Sales Representative,Bachelor,Divorced,3.0,5281.0,No,3,4.0,3.0,2,No
+E0402,20,Male,Finance,Finance Manager,Bachelor,Married,0.0,5509.0,No,2,2.0,1.0,3,No
+E0405,32,Male,IT,IT Support,Below College,Married,0.0,3239.0,Yes,2,3.0,2.0,1,Yes
+E0730,30,Female,Research & Development,Research Director,Bachelor,Married,3.0,5537.0,No,2,2.0,4.0,3,No
+E0982,41,Female,Human Resources,HR Manager,Bachelor,Married,17.0,7969.0,No,2,1.0,2.0,2,No
+E0886,37,Male,IT,Software Engineer,Below College,Single,6.0,4163.0,No,3,4.0,3.0,0,No
+E0777,37,Male,Research & Development,Research Director,Bachelor,Married,6.0,5281.0,No,3,1.0,2.0,5,No
+E0539,43,Female,Research & Development,Research Director,Doctor,Married,17.0,8377.0,No,1,1.0,1.0,5,No
+E0846,35,Female,Research & Development,Research Scientist,Below College,Married,11.0,6595.0,No,2,2.0,2.0,6,No
+E0452,33,Female,Research & Development,Laboratory Technician,Master,Divorced,3.0,5162.0,No,1,1.0,3.0,6,No
+E0006,38,Female,Human Resources,HR Manager,Master,Divorced,8.0,4099.0,Yes,4,3.0,2.0,5,No
+E0507,30,Female,IT,Software Engineer,Master,Married,2.0,6076.0,No,1,3.0,3.0,5,Yes
+E0143,30,Female,Sales,Sales Executive,Bachelor,Married,1.0,5090.0,No,2,4.0,1.0,3,No
+E0789,26,Female,Research & Development,Research Scientist,College,Married,0.0,4124.0,Yes,2,,3.0,2,Yes
+E0393,33,Female,IT,Software Engineer,Doctor,Divorced,0.0,5138.0,No,1,3.0,1.0,6,No
+E0839,34,Male,Research & Development,Research Director,Doctor,Married,8.0,6588.0,Yes,2,4.0,2.0,2,No
+E0700,42,Female,Research & Development,Laboratory Technician,Master,Single,4.0,4613.0,No,2,1.0,4.0,6,Yes
+E0192,36,Female,Sales,Sales Representative,Bachelor,Married,12.0,8362.0,No,2,3.0,2.0,4,No
+E0359,42,Female,IT,Systems Analyst,College,Married,1.0,5339.0,No,4,2.0,1.0,2,Yes
+E0200,45,Male,Sales,Sales Executive,Bachelor,Divorced,1.0,7032.0,Yes,3,2.0,2.0,5,No
+E0859,59,Female,Finance,Finance Manager,Doctor,Divorced,20.0,6976.0,No,3,3.0,4.0,5,No
+E0304,21,Female,Human Resources,HR Manager,Bachelor,Single,2.0,3241.0,Yes,4,3.0,2.0,0,No
+E0424,18,Male,IT,Software Engineer,Master,Divorced,0.0,7537.0,No,4,3.0,2.0,4,No
+E0855,32,Female,Sales,Sales Representative,Master,Married,13.0,6612.0,No,1,1.0,3.0,2,No
+E0441,32,Female,Sales,Sales Executive,Master,Single,13.0,6931.0,No,4,3.0,1.0,1,Yes
+E0913,54,Female,Sales,Sales Representative,Below College,Married,,5845.0,No,1,1.0,1.0,2,No
+E0444,39,Male,Sales,Sales Executive,Bachelor,Divorced,9.0,6627.0,No,2,3.0,1.0,3,No
+E0549,34,Female,Research & Development,Research Scientist,Doctor,Divorced,0.0,4235.0,Yes,1,1.0,2.0,2,No
+E0268,55,Male,Research & Development,Research Scientist,College,Married,12.0,8059.0,No,4,3.0,1.0,1,No
+E0241,44,Female,Human Resources,HR Manager,Master,Single,16.0,7653.0,Yes,2,4.0,3.0,6,No
+E0291,18,Male,IT,Software Engineer,Doctor,Single,0.0,4095.0,Yes,2,1.0,3.0,2,No
+E0826,19,Female,Research & Development,Laboratory Technician,Below College,Divorced,0.0,4584.0,Yes,3,3.0,4.0,0,Yes
+E0145,28,Female,Human Resources,HR Manager,College,Divorced,1.0,7863.0,Yes,2,3.0,1.0,1,Yes
+E0812,37,Male,Research & Development,Research Director,College,Divorced,15.0,9517.0,No,2,1.0,3.0,6,No
+E0368,27,Male,IT,Systems Analyst,Master,Married,0.0,7052.0,No,2,2.0,3.0,4,No
+E0522,36,Male,Human Resources,HR Manager,Doctor,Married,15.0,7021.0,No,1,1.0,2.0,3,No
+E0643,49,Male,Sales,Sales Representative,Below College,Single,16.0,8650.0,Yes,1,2.0,3.0,2,Yes
+E0877,36,Female,Sales,Sales Representative,Bachelor,Married,15.0,8338.0,No,1,4.0,4.0,6,No
+E0742,32,Female,Research & Development,Research Director,College,Married,9.0,8070.0,No,2,4.0,2.0,6,No
+E0852,36,Male,IT,IT Support,Below College,Divorced,6.0,3437.0,No,4,4.0,2.0,2,No
+E0735,25,Male,Research & Development,Laboratory Technician,Bachelor,Single,0.0,6311.0,Yes,1,3.0,1.0,2,Yes
+E0932,34,Male,Human Resources,HR Specialist,College,Married,2.0,5269.0,Yes,2,3.0,1.0,2,No
+E0598,39,Male,IT,IT Support,Bachelor,Single,3.0,5977.0,No,1,1.0,1.0,5,No
+E0189,41,Male,Research & Development,Research Scientist,Master,Divorced,7.0,4388.0,No,2,1.0,3.0,4,No
+E0889,40,Male,Research & Development,Research Director,Bachelor,Married,3.0,4860.0,Yes,2,4.0,4.0,0,Yes
+E0492,23,Female,Finance,Accountant,Doctor,Divorced,4.0,3787.0,No,2,3.0,3.0,1,No
+E0768,43,Female,Research & Development,Laboratory Technician,Doctor,Divorced,5.0,7977.0,Yes,1,3.0,2.0,1,No
+E0996,34,Female,Finance,Financial Analyst,Master,Single,7.0,3970.0,Yes,3,4.0,4.0,2,No
+E0798,34,Female,IT,IT Support,Below College,Divorced,6.0,6369.0,No,2,2.0,2.0,1,No
+E0972,33,Male,IT,IT Support,Bachelor,Divorced,2.0,7713.0,No,3,2.0,1.0,5,No
+E0647,45,Male,Research & Development,Laboratory Technician,Master,Divorced,19.0,,No,4,2.0,1.0,4,No
+E0558,35,Female,Research & Development,Laboratory Technician,Bachelor,Single,5.0,5983.0,No,3,1.0,2.0,5,No
+E0848,23,Female,Human Resources,HR Manager,Doctor,Divorced,5.0,,No,4,4.0,3.0,3,No
+E0744,28,Male,Research & Development,Research Scientist,College,Married,3.0,6955.0,No,4,2.0,1.0,1,Yes
+E0956,22,Female,Research & Development,Research Director,Below College,Single,3.0,6239.0,No,2,4.0,3.0,5,No
+E0635,36,Female,Research & Development,Research Director,Master,Single,13.0,7274.0,No,2,2.0,1.0,6,No
+E0573,41,Male,Finance,Accountant,Below College,Single,17.0,9378.0,Yes,1,1.0,3.0,0,Yes
+E0462,33,Male,Sales,Sales Executive,Bachelor,Single,10.0,7909.0,No,4,4.0,3.0,3,No
+E0434,36,Male,Research & Development,Research Scientist,Doctor,Divorced,11.0,6420.0,Yes,1,3.0,3.0,2,No
+E0023,28,Female,Research & Development,Research Director,Doctor,Single,7.0,3853.0,No,2,3.0,4.0,0,No
+E0335,42,Female,Sales,Sales Executive,Bachelor,Married,18.0,8506.0,Yes,3,3.0,4.0,2,No
+E0837,55,Male,IT,Systems Analyst,Below College,Divorced,15.0,7187.0,No,4,2.0,4.0,4,No
+E0259,45,Male,IT,Software Engineer,College,Divorced,16.0,4497.0,No,4,2.0,1.0,5,No
+E0595,37,Male,Research & Development,Research Director,Master,Married,4.0,6185.0,No,3,4.0,3.0,3,No
+E0925,55,Male,Research & Development,Research Director,Doctor,Single,36.0,11145.0,No,1,2.0,4.0,4,No
+E0265,41,Female,Research & Development,Research Scientist,Doctor,Divorced,18.0,8832.0,No,3,4.0,4.0,1,No
+E0604,35,Female,Research & Development,Laboratory Technician,College,Single,5.0,6452.0,Yes,4,2.0,1.0,0,Yes
+E0364,31,Male,Human Resources,HR Manager,Bachelor,Married,10.0,7142.0,No,4,2.0,2.0,2,No
+E0547,42,Male,Sales,Sales Representative,Doctor,Single,3.0,8182.0,Yes,1,4.0,4.0,2,No
+E0618,29,Male,Research & Development,Research Director,Doctor,Single,4.0,6802.0,Yes,2,4.0,3.0,2,No
+E0234,40,Male,IT,Software Engineer,College,Married,20.0,5742.0,Yes,1,3.0,4.0,6,No
+E0923,28,Female,Research & Development,Research Scientist,Below College,Divorced,6.0,5561.0,Yes,2,2.0,4.0,1,No
+E0320,23,Male,IT,IT Support,Master,Single,1.0,4379.0,No,2,2.0,1.0,5,No
+E0092,51,Female,Research & Development,Laboratory Technician,College,Married,0.0,6216.0,No,3,3.0,2.0,2,No
+E0021,23,Male,Finance,Finance Manager,Below College,Divorced,4.0,,Yes,1,1.0,3.0,6,Yes
+E0443,39,Female,Finance,Finance Manager,College,Married,14.0,6945.0,Yes,2,1.0,3.0,6,No
+E0275,48,Female,Sales,Sales Manager,Doctor,Divorced,17.0,10365.0,No,4,3.0,4.0,6,No
+E0878,23,Male,Research & Development,Research Scientist,College,Divorced,0.0,4181.0,No,2,2.0,3.0,4,No
+E0866,49,Male,IT,Systems Analyst,College,Married,4.0,4359.0,Yes,3,4.0,3.0,2,Yes
+E0824,34,Female,Research & Development,Research Scientist,Master,Divorced,13.0,8667.0,Yes,4,4.0,3.0,6,Yes
+E0358,19,Female,Research & Development,Laboratory Technician,Bachelor,Married,1.0,5088.0,No,4,1.0,3.0,1,No
+E0978,37,Male,IT,Systems Analyst,Master,Married,8.0,5690.0,No,1,4.0,1.0,3,No
+E0027,28,Male,Research & Development,Research Scientist,Bachelor,Married,9.0,,No,4,1.0,4.0,5,No
+E0329,29,Male,Finance,Accountant,Master,Married,11.0,6693.0,Yes,2,4.0,1.0,5,No
+E0971,25,Male,IT,Software Engineer,College,Married,5.0,10085.0,No,1,2.0,2.0,0,No
+E0807,29,Male,Research & Development,Research Scientist,College,Divorced,0.0,5833.0,Yes,2,4.0,1.0,4,Yes
+E0954,26,Male,Sales,Sales Representative,Below College,Married,0.0,3631.0,No,1,2.0,4.0,2,No
+E0378,40,Male,Research & Development,Research Director,College,Married,20.0,8406.0,Yes,1,4.0,3.0,1,Yes
+E0961,46,Male,Research & Development,Research Director,Bachelor,Married,3.0,6152.0,No,1,2.0,4.0,4,Yes
+E0576,35,Male,Research & Development,Research Scientist,Master,Married,4.0,8038.0,No,4,3.0,2.0,6,No
+E0376,41,Male,IT,Systems Analyst,Doctor,Divorced,17.0,8061.0,No,3,4.0,1.0,3,No
+E0071,20,Female,Research & Development,Laboratory Technician,College,Single,,6585.0,No,2,1.0,1.0,2,Yes
+E1000,42,Female,Research & Development,Laboratory Technician,Below College,Divorced,0.0,1444.0,No,3,2.0,4.0,2,No
+E0055,18,Female,Sales,Sales Representative,Master,Single,0.0,3192.0,No,2,3.0,1.0,3,No
+E0851,29,Female,Human Resources,HR Manager,Doctor,Single,7.0,7296.0,No,2,1.0,3.0,5,No
+E0264,18,Male,Sales,Sales Representative,Below College,Single,0.0,3216.0,Yes,2,1.0,4.0,1,Yes
+E0546,36,Female,Research & Development,Research Director,Below College,Divorced,18.0,6512.0,No,4,1.0,2.0,1,Yes
+E0232,31,Male,Research & Development,Research Director,Bachelor,Single,8.0,6851.0,Yes,3,4.0,4.0,6,Yes
+E0591,41,Female,Sales,Sales Manager,Bachelor,Single,17.0,6308.0,No,3,1.0,2.0,4,No
+E0069,26,Male,Human Resources,HR Manager,Doctor,Single,3.0,,No,4,2.0,2.0,0,No
+E0898,18,Male,Research & Development,Research Director,Below College,Single,0.0,4329.0,Yes,3,2.0,2.0,4,No
+E0177,31,Female,IT,Software Engineer,Bachelor,Divorced,10.0,7962.0,Yes,4,3.0,4.0,2,No
+E0797,31,Male,IT,Software Engineer,Doctor,Single,12.0,5631.0,No,1,3.0,2.0,6,No
+E0952,54,Female,Human Resources,HR Manager,Master,Single,20.0,7981.0,No,1,4.0,2.0,4,Yes
+E0457,33,Male,Sales,Sales Executive,Master,Divorced,13.0,8288.0,Yes,2,4.0,3.0,3,No
+E0843,36,Female,Research & Development,Laboratory Technician,Doctor,Single,13.0,8383.0,No,4,3.0,1.0,0,No
+E0634,51,Female,Research & Development,Research Director,Below College,Divorced,29.0,10018.0,No,2,4.0,4.0,2,No
+E0722,32,Male,Sales,Sales Manager,Doctor,Divorced,10.0,5737.0,No,1,4.0,3.0,1,No
+E0426,33,Male,Finance,Finance Manager,Master,Divorced,13.0,5466.0,No,2,1.0,1.0,0,No
+E0664,51,Female,IT,Systems Analyst,Bachelor,Single,20.0,8672.0,No,1,4.0,2.0,3,No
+E0486,38,Female,Research & Development,Laboratory Technician,Master,Single,3.0,4909.0,Yes,2,3.0,3.0,6,No
+E0255,40,Male,IT,Software Engineer,Master,Single,2.0,6216.0,No,4,4.0,4.0,4,No
+E0010,40,Male,IT,IT Support,Below College,Married,0.0,5681.0,Yes,4,3.0,1.0,2,Yes
+E0738,35,Male,Sales,Sales Executive,Doctor,Single,3.0,5838.0,Yes,4,4.0,1.0,1,Yes
+E0906,36,Female,Research & Development,Research Scientist,Below College,Single,14.0,8360.0,No,2,1.0,1.0,1,No
+E0146,33,Male,Finance,Finance Manager,Below College,Single,11.0,,No,4,1.0,4.0,1,No
+E0603,38,Female,IT,Software Engineer,Below College,Divorced,15.0,9431.0,No,3,4.0,1.0,6,Yes
+E0833,25,Female,Sales,Sales Manager,College,Married,7.0,2790.0,No,1,1.0,2.0,5,No
+E0345,31,Male,Sales,Sales Executive,Bachelor,Single,0.0,5948.0,No,1,1.0,2.0,2,No
+E0351,18,Female,Sales,Sales Manager,Doctor,Divorced,0.0,5714.0,No,2,4.0,4.0,2,Yes
+E0734,38,Male,IT,Systems Analyst,Master,Single,16.0,5650.0,No,3,4.0,1.0,3,No
+E0239,26,Male,IT,Software Engineer,Below College,Divorced,0.0,4788.0,No,1,2.0,2.0,0,No
+E0639,47,Male,Research & Development,Research Scientist,Below College,Single,25.0,13916.0,No,2,1.0,3.0,1,No
+E0488,45,Female,Finance,Finance Manager,Bachelor,Divorced,21.0,8684.0,No,2,3.0,1.0,4,No
+E0897,44,Female,IT,IT Support,Bachelor,Divorced,9.0,6803.0,No,3,4.0,1.0,2,No
+E0144,26,Female,Research & Development,,Doctor,Married,1.0,5235.0,No,1,4.0,3.0,4,No
+E0385,36,Male,Sales,Sales Representative,Doctor,Married,18.0,8174.0,No,2,1.0,2.0,6,No
+E0231,35,Female,Research & Development,Research Director,College,Divorced,1.0,5646.0,Yes,3,2.0,,0,No
+E0057,42,Male,Research & Development,Research Director,Doctor,Married,17.0,6617.0,No,1,4.0,4.0,4,No
+E0614,18,Male,Sales,Sales Manager,Doctor,Single,0.0,4188.0,No,3,1.0,2.0,0,No
+E0669,33,Male,Sales,Sales Representative,Bachelor,Divorced,10.0,8454.0,No,4,2.0,3.0,3,No
+E0465,27,Female,Sales,Sales Manager,Doctor,Divorced,3.0,2485.0,Yes,4,4.0,3.0,4,No
+E0313,35,Female,IT,IT Support,Below College,Divorced,11.0,9168.0,No,4,3.0,3.0,1,Yes
+E0622,40,Male,IT,IT Support,Master,Divorced,7.0,6049.0,Yes,3,1.0,1.0,0,No
+E0290,39,Female,Research & Development,Laboratory Technician,College,Single,15.0,9085.0,No,3,1.0,3.0,3,No
+E0358,19,Female,Research & Development,Laboratory Technician,Bachelor,Married,1.0,5088.0,No,4,1.0,3.0,1,No
+E0001,26,Female,IT,Software Engineer,Bachelor,Divorced,3.0,5118.0,No,4,3.0,4.0,3,No
+E0752,39,Male,Sales,Sales Executive,Bachelor,Single,9.0,5910.0,Yes,1,3.0,4.0,2,Yes
+E0326,38,Male,Finance,Financial Analyst,Master,Married,6.0,7308.0,No,3,1.0,4.0,1,No
+E0745,35,Male,Research & Development,Research Scientist,College,Single,14.0,7432.0,Yes,3,4.0,3.0,1,Yes
+E0937,39,Male,Human Resources,HR Manager,Doctor,Married,8.0,5237.0,Yes,3,4.0,4.0,0,No
+E0545,39,Female,Research & Development,Research Director,Master,Single,6.0,5135.0,No,3,1.0,4.0,0,No
+E0046,37,Female,Finance,Financial Analyst,Bachelor,Single,16.0,9450.0,No,3,3.0,3.0,0,No
+E0299,40,Female,Sales,Sales Executive,Master,Divorced,10.0,6470.0,Yes,3,2.0,2.0,3,No
+E0156,34,Male,Sales,Sales Executive,Bachelor,Married,1.0,3949.0,Yes,3,4.0,3.0,0,No
+E0354,30,Female,IT,Systems Analyst,Bachelor,Divorced,1.0,4892.0,No,1,2.0,3.0,6,No
+E0805,44,Female,Research & Development,Laboratory Technician,Doctor,Single,4.0,3803.0,No,2,4.0,2.0,6,No
+E0267,43,Female,Research & Development,Laboratory Technician,Doctor,Married,13.0,8306.0,Yes,2,2.0,1.0,4,No
+E0991,32,Male,IT,Software Engineer,College,Married,10.0,7007.0,No,3,2.0,,1,No
+E0929,31,Male,Research & Development,Research Scientist,Doctor,Divorced,2.0,3155.0,Yes,2,2.0,3.0,1,No
+E0535,18,Female,Research & Development,Research Director,Doctor,Married,0.0,4986.0,No,4,4.0,4.0,1,No
+E0562,39,Male,Sales,Sales Representative,Master,Divorced,9.0,7560.0,No,4,3.0,3.0,2,No
+E0840,27,Male,IT,Software Engineer,Bachelor,Single,0.0,2974.0,No,2,4.0,1.0,4,No
+E0981,32,Female,Sales,Sales Manager,Master,Single,12.0,8059.0,No,3,3.0,4.0,6,No
+E0305,46,Male,Sales,Sales Executive,Doctor,Married,11.0,7904.0,No,3,1.0,2.0,3,No
+E0099,36,Male,Sales,Sales Representative,Below College,Married,3.0,4318.0,Yes,4,4.0,3.0,0,No
+E0743,42,Male,IT,IT Support,Below College,Divorced,,9642.0,No,1,1.0,1.0,6,No
+E0062,44,Female,Sales,Sales Representative,Doctor,Divorced,24.0,9433.0,Yes,2,2.0,1.0,4,Yes
+E0026,38,Female,IT,IT Support,Bachelor,Single,13.0,6812.0,No,1,4.0,3.0,6,No
+E0874,28,Female,Research & Development,Research Director,Bachelor,Single,6.0,6439.0,No,4,1.0,2.0,5,No
+E0503,37,Male,Research & Development,Laboratory Technician,College,Single,2.0,3719.0,Yes,4,1.0,2.0,3,No
+E0430,38,Male,Research & Development,Laboratory Technician,Doctor,Married,3.0,5897.0,No,2,2.0,2.0,3,No
+E0609,45,Male,Research & Development,Laboratory Technician,Bachelor,Married,18.0,8847.0,No,3,3.0,4.0,5,Yes
+E0677,49,Male,Research & Development,Research Director,Master,Married,14.0,5743.0,No,2,,3.0,0,No
+E0090,18,Male,Sales,Sales Representative,College,Married,0.0,5899.0,No,3,3.0,3.0,5,No
+E0052,32,Male,Research & Development,,College,Divorced,8.0,7479.0,No,3,1.0,2.0,3,No
+E0939,36,Male,Research & Development,Research Director,Bachelor,Divorced,8.0,8061.0,No,1,2.0,4.0,4,Yes
+E0437,28,Female,Research & Development,Research Scientist,Master,Single,3.0,4769.0,No,2,2.0,3.0,4,No
+E0779,25,Male,Research & Development,Laboratory Technician,Below College,Single,1.0,3853.0,Yes,3,3.0,4.0,5,No
+E0962,45,Female,Sales,Sales Executive,College,Single,7.0,6019.0,No,1,4.0,4.0,0,No
+E0086,34,Male,IT,Software Engineer,Bachelor,Married,2.0,,Yes,3,2.0,3.0,6,Yes
+E0731,53,Male,Sales,Sales Representative,Master,Single,29.0,9626.0,No,3,2.0,3.0,5,No
+E0629,41,Female,Research & Development,Research Director,Doctor,Married,11.0,6725.0,No,3,4.0,3.0,6,No
+E0461,29,Male,Research & Development,Research Scientist,Master,Single,1.0,3443.0,No,2,2.0,3.0,1,No
+E0091,25,Male,Research & Development,Research Director,Bachelor,Single,6.0,7453.0,No,4,2.0,3.0,3,No
+E0911,24,Male,IT,IT Support,College,Single,4.0,6665.0,Yes,2,1.0,4.0,3,No
+E0081,45,Male,Human Resources,HR Manager,Doctor,Married,0.0,6178.0,No,1,1.0,3.0,4,Yes
+E0666,43,Female,Human Resources,HR Manager,Master,Divorced,11.0,6166.0,No,3,4.0,1.0,5,No
+E0567,30,Male,Research & Development,Research Scientist,College,Married,5.0,4740.0,Yes,3,,1.0,3,No
+E0164,24,Male,IT,IT Support,Doctor,Married,3.0,,No,2,4.0,4.0,0,Yes
+E0479,33,Female,Sales,Sales Representative,Master,Divorced,11.0,,No,1,4.0,3.0,3,No
+E0960,25,Female,Sales,,Master,Married,3.0,3695.0,No,2,3.0,2.0,1,No
+E0111,38,Male,Human Resources,HR Manager,Master,Divorced,15.0,4347.0,No,1,3.0,2.0,2,No
+E0694,50,Female,Sales,Sales Executive,Doctor,Divorced,8.0,6881.0,Yes,2,1.0,3.0,5,No
+E0065,52,Female,Research & Development,Research Scientist,College,Single,33.0,10396.0,No,3,4.0,2.0,6,No
+E0056,39,Male,Finance,Financial Analyst,Master,Divorced,8.0,6304.0,No,4,2.0,2.0,0,No
+E0926,36,Male,IT,Software Engineer,Master,Divorced,0.0,3107.0,No,3,3.0,,3,No
+E0341,42,Male,Research & Development,Research Scientist,Bachelor,Single,7.0,7268.0,No,3,4.0,2.0,1,No
+E0303,43,Female,Research & Development,Laboratory Technician,Doctor,Married,2.0,5197.0,Yes,2,1.0,1.0,1,No
+E0290,39,Female,Research & Development,Laboratory Technician,College,Single,15.0,9085.0,No,3,1.0,3.0,3,No
+E0423,36,Female,Finance,Accountant,Doctor,Single,3.0,5466.0,No,2,3.0,2.0,5,No
+E0059,41,Male,Sales,Sales Representative,Below College,Single,4.0,3133.0,No,2,4.0,4.0,5,No
+E0126,22,Male,Research & Development,Laboratory Technician,Doctor,Married,1.0,3903.0,No,3,3.0,3.0,0,No
+E0370,36,Female,Research & Development,Research Director,Below College,Married,16.0,8900.0,No,3,4.0,2.0,0,Yes
+E0007,33,Male,Research & Development,Laboratory Technician,Doctor,Married,3.0,4646.0,No,1,3.0,3.0,3,No
+E0338,33,Male,Research & Development,Research Scientist,Bachelor,Divorced,13.0,6755.0,No,2,2.0,3.0,1,No
+E0166,49,Female,Finance,Financial Analyst,Bachelor,Divorced,25.0,11384.0,No,1,2.0,3.0,6,No
+E0187,23,Male,Research & Development,Research Director,College,Married,4.0,7113.0,Yes,2,1.0,4.0,5,No
+E0564,45,Male,IT,Software Engineer,Bachelor,Married,16.0,8209.0,No,1,3.0,3.0,2,No
+E0063,27,Male,Research & Development,Laboratory Technician,Doctor,Married,5.0,4971.0,No,3,3.0,4.0,3,No
+E0746,48,Male,Finance,Finance Manager,Doctor,Married,10.0,6622.0,No,1,4.0,2.0,4,No
+E0493,32,Female,IT,Systems Analyst,College,Married,5.0,6104.0,No,3,2.0,4.0,6,No
+E0093,31,Female,Finance,Accountant,Master,Single,0.0,4996.0,No,1,2.0,3.0,0,No
+E0342,27,Female,Sales,Sales Representative,Below College,Single,0.0,2509.0,No,1,1.0,,2,No
+E0842,55,Male,Sales,Sales Executive,Doctor,Divorced,36.0,9768.0,No,4,3.0,3.0,2,No
+E0980,30,Female,Research & Development,Research Scientist,Master,Married,11.0,,No,1,1.0,2.0,2,No
+E0289,18,Female,Sales,Sales Executive,Bachelor,Divorced,0.0,3687.0,No,2,4.0,,3,No
+E0680,31,Male,IT,Software Engineer,Doctor,Divorced,3.0,5208.0,No,4,4.0,1.0,4,Yes
+E0394,36,Female,Research & Development,Laboratory Technician,College,Single,1.0,5567.0,No,2,2.0,1.0,1,No
+E0191,24,Male,IT,IT Support,Doctor,Divorced,5.0,5544.0,No,1,2.0,3.0,4,No
+E0871,34,Male,IT,IT Support,Doctor,Single,15.0,8297.0,No,1,2.0,3.0,4,No
+E0613,41,Female,Research & Development,Laboratory Technician,College,Married,20.0,8978.0,No,4,3.0,1.0,6,No
+E0412,38,Female,Research & Development,Research Scientist,Doctor,Married,19.0,6184.0,No,1,3.0,1.0,3,Yes
+E0282,34,Female,Research & Development,Research Director,Master,Single,14.0,7246.0,No,2,2.0,1.0,6,No
+E0236,34,Female,Sales,Sales Executive,College,Divorced,4.0,5072.0,No,2,3.0,1.0,2,No
+E0141,41,Male,Sales,Sales Manager,Master,Married,12.0,8661.0,No,2,4.0,2.0,0,No
+E0031,25,Female,Sales,Sales Representative,Doctor,Divorced,4.0,6393.0,No,1,1.0,4.0,6,No
+E0912,32,Female,Sales,Sales Executive,Bachelor,Married,1.0,5371.0,No,4,1.0,1.0,2,No
+E0431,38,Male,Finance,Finance Manager,Bachelor,Married,20.0,,No,3,3.0,4.0,6,No
+E0632,46,Male,IT,IT Support,Below College,Married,4.0,6715.0,No,3,4.0,1.0,6,No
+E0936,46,Male,Research & Development,Laboratory Technician,Master,Married,8.0,8327.0,No,1,3.0,4.0,5,No
+E0117,30,Male,Human Resources,HR Specialist,Bachelor,Divorced,3.0,5126.0,Yes,4,2.0,4.0,1,Yes
+E0158,40,Male,Research & Development,Research Scientist,Master,Married,15.0,5452.0,No,2,2.0,3.0,5,No
+E0035,33,Female,IT,Software Engineer,Master,Single,13.0,8010.0,No,1,1.0,3.0,6,Yes
+E0767,34,Female,Research & Development,Research Director,Master,Single,13.0,6158.0,No,1,2.0,4.0,6,No
+E0620,50,Female,IT,Systems Analyst,Bachelor,Single,8.0,6363.0,No,4,3.0,4.0,3,No
+E0374,31,Male,Research & Development,Research Scientist,Doctor,Divorced,7.0,7298.0,Yes,2,4.0,3.0,5,No
+E0652,36,Female,IT,Software Engineer,Master,Married,11.0,7636.0,Yes,3,2.0,1.0,3,No
+E0270,37,Male,Finance,Accountant,Doctor,Married,1.0,,No,3,3.0,2.0,4,No
+E0793,29,Female,IT,Software Engineer,Bachelor,Single,3.0,4917.0,No,1,2.0,4.0,0,No
+E0661,29,Male,Human Resources,HR Specialist,Doctor,Married,5.0,4476.0,Yes,4,2.0,3.0,5,No
+E0818,35,Male,Sales,Sales Executive,Master,Divorced,0.0,2462.0,Yes,2,3.0,2.0,0,No
+E0642,34,Male,IT,Systems Analyst,Below College,Single,16.0,6689.0,Yes,3,1.0,1.0,4,No
+E0504,30,Female,IT,Systems Analyst,Bachelor,Divorced,2.0,2759.0,Yes,1,1.0,2.0,5,No
+E0915,18,Male,Research & Development,Laboratory Technician,Bachelor,Divorced,0.0,3445.0,No,1,3.0,2.0,0,No
+E0946,33,Male,Human Resources,HR Specialist,College,Divorced,9.0,6785.0,No,3,2.0,2.0,5,No
+E0362,33,Male,IT,IT Support,Bachelor,Married,5.0,4623.0,No,1,1.0,1.0,6,No
+E0253,38,Male,Research & Development,Laboratory Technician,Master,Divorced,16.0,7086.0,No,3,4.0,1.0,3,No
+E0349,23,Female,IT,Software Engineer,Doctor,Divorced,2.0,2717.0,No,4,3.0,1.0,6,No
+E0356,37,Male,Research & Development,Laboratory Technician,Below College,Single,18.0,9504.0,No,1,3.0,4.0,0,Yes
+E0432,39,Male,IT,IT Support,College,Married,16.0,6703.0,No,2,2.0,3.0,5,No
+E0047,28,Male,IT,Systems Analyst,Doctor,Divorced,9.0,6619.0,Yes,1,3.0,1.0,4,Yes
+E0410,35,Male,IT,Software Engineer,Bachelor,Single,6.0,7429.0,No,3,2.0,2.0,2,No
+E0512,27,Female,Research & Development,Research Director,College,Married,5.0,,No,2,1.0,4.0,4,No
+E0782,41,Female,Research & Development,Laboratory Technician,Bachelor,Divorced,2.0,4309.0,No,3,4.0,1.0,2,No
+E0949,37,Male,Sales,Sales Representative,College,Married,12.0,5384.0,No,2,1.0,1.0,6,No
+E0513,45,Male,IT,Systems Analyst,Master,Divorced,23.0,11589.0,No,1,4.0,2.0,3,No
+E0674,30,Female,IT,Software Engineer,College,Single,6.0,5469.0,Yes,2,2.0,4.0,2,No
+E0532,34,Female,Finance,Financial Analyst,College,Married,16.0,8661.0,No,3,2.0,2.0,1,No
+E0556,56,Male,Research & Development,Laboratory Technician,College,Divorced,15.0,10733.0,No,3,2.0,2.0,5,No
+E0893,31,Male,Research & Development,Laboratory Technician,Below College,Married,10.0,5195.0,No,3,1.0,1.0,6,No
+E0563,33,Female,IT,IT Support,Doctor,Married,6.0,6843.0,Yes,4,4.0,1.0,2,No
+E0044,42,Female,Human Resources,HR Specialist,Bachelor,Single,17.0,8135.0,Yes,4,4.0,1.0,0,No
+E0319,54,Female,IT,Systems Analyst,Master,Divorced,8.0,5722.0,Yes,2,2.0,3.0,5,No
+E0110,31,Female,Sales,Sales Manager,Master,Single,0.0,4141.0,No,4,1.0,4.0,0,No
+E0707,24,Female,Sales,Sales Representative,Below College,Married,1.0,3888.0,No,4,4.0,1.0,6,Yes
+E0498,43,Female,Research & Development,Laboratory Technician,Master,Married,5.0,4469.0,Yes,3,4.0,4.0,1,No
+E0213,37,Male,Research & Development,Laboratory Technician,College,Married,15.0,6969.0,No,4,3.0,3.0,5,No
+E0015,41,Female,Research & Development,Laboratory Technician,Bachelor,Divorced,7.0,7208.0,No,1,2.0,2.0,4,No
+E0817,38,Male,IT,Software Engineer,Bachelor,Divorced,20.0,9345.0,Yes,2,1.0,4.0,4,No
+E0453,36,Male,IT,IT Support,Master,Single,15.0,6808.0,No,2,4.0,3.0,5,No
+E0511,26,Male,Sales,Sales Representative,College,Married,3.0,2938.0,No,1,3.0,3.0,1,No
+E0626,18,Male,Sales,Sales Executive,College,Single,0.0,,No,4,4.0,2.0,4,No
+E0870,42,Male,Finance,Finance Manager,Bachelor,Divorced,6.0,5131.0,Yes,2,3.0,4.0,0,No
+E0398,40,Female,Sales,Sales Executive,Bachelor,Single,8.0,5800.0,Yes,4,3.0,2.0,5,No
+E0469,32,Male,Sales,Sales Manager,College,Single,14.0,6819.0,No,4,4.0,1.0,4,Yes
+E0985,57,Male,IT,Systems Analyst,Doctor,Single,20.0,10185.0,Yes,2,3.0,1.0,5,No
+E0159,35,Male,Sales,Sales Executive,Bachelor,Single,2.0,2945.0,No,3,4.0,1.0,1,No
+E0934,31,Male,Finance,Financial Analyst,Doctor,Married,9.0,7828.0,No,2,4.0,2.0,4,No
+E0058,49,Female,Research & Development,Laboratory Technician,Bachelor,Divorced,4.0,4377.0,No,1,1.0,1.0,6,Yes
+E0122,33,Female,Sales,Sales Executive,Below College,Single,6.0,4403.0,No,2,4.0,3.0,3,No
+E0865,45,Male,Research & Development,Research Scientist,Bachelor,Married,10.0,7452.0,Yes,1,3.0,2.0,0,No
+E0215,55,Male,Finance,Accountant,Bachelor,Single,28.0,8198.0,No,1,1.0,4.0,1,No
+E0616,18,Female,IT,Software Engineer,Master,Married,0.0,3729.0,Yes,3,3.0,1.0,3,Yes
+E0718,53,Female,IT,Systems Analyst,College,Single,,10342.0,No,4,2.0,2.0,6,No
+E0713,40,Female,Human Resources,HR Manager,Doctor,Single,11.0,6228.0,Yes,4,2.0,3.0,2,No
+E0844,41,Male,Research & Development,Research Scientist,Doctor,Single,9.0,5355.0,Yes,3,3.0,4.0,2,No
+E0466,45,Female,IT,Software Engineer,College,Single,8.0,6355.0,No,2,3.0,4.0,3,No
+E0942,35,Female,IT,Systems Analyst,Doctor,Divorced,14.0,4793.0,No,3,4.0,3.0,3,No
+E0097,20,Male,Sales,Sales Executive,Below College,Single,2.0,4173.0,No,3,1.0,4.0,2,No
+E0506,31,Female,Research & Development,Laboratory Technician,College,Divorced,5.0,,Yes,3,2.0,2.0,5,No
+E0524,55,Female,Finance,Finance Manager,Bachelor,Married,17.0,6506.0,No,1,2.0,1.0,6,No
+E0383,34,Male,Research & Development,Research Scientist,Doctor,Single,4.0,6006.0,No,1,3.0,1.0,5,Yes
+E0061,35,Female,IT,IT Support,College,Married,7.0,4640.0,No,4,1.0,2.0,6,No
+E0068,49,Female,Sales,Sales Manager,Bachelor,Single,25.0,10134.0,No,2,3.0,4.0,2,No
+E0470,30,Male,Research & Development,Research Director,Bachelor,Divorced,4.0,3100.0,Yes,3,4.0,3.0,6,No
+E0570,29,Female,Human Resources,HR Manager,Below College,Married,3.0,7540.0,No,4,4.0,3.0,2,No
+E0216,41,Male,IT,Software Engineer,Bachelor,Single,0.0,4998.0,No,1,1.0,4.0,3,Yes
+E0053,48,Male,Research & Development,Research Director,Bachelor,Divorced,19.0,7278.0,No,1,3.0,1.0,2,No
+E0529,20,Male,IT,Software Engineer,College,Single,1.0,5589.0,No,4,1.0,3.0,2,No
+E0042,31,Male,Research & Development,Research Director,Bachelor,Single,7.0,3543.0,No,1,2.0,2.0,0,No
+E0179,26,Female,Finance,Financial Analyst,Doctor,Single,6.0,5793.0,No,3,1.0,,6,No
+E0585,35,Female,Sales,Sales Executive,Below College,Single,15.0,,No,4,4.0,1.0,5,No
+E0748,42,Female,Research & Development,Research Director,Bachelor,Single,11.0,5771.0,No,4,2.0,3.0,0,No
+E0134,41,Female,Sales,Sales Manager,Doctor,Single,9.0,8752.0,Yes,4,3.0,3.0,2,No
+E0447,24,Female,Sales,Sales Representative,Doctor,Divorced,5.0,5675.0,No,4,4.0,3.0,5,No
+E0485,36,Male,Research & Development,Research Director,Master,Divorced,2.0,2575.0,Yes,3,4.0,3.0,4,No
+E0095,38,Female,Research & Development,Laboratory Technician,Master,Married,0.0,1957.0,No,2,1.0,2.0,0,No
+E0369,32,Male,Finance,Financial Analyst,Below College,Married,13.0,7030.0,No,4,3.0,3.0,4,No
+E0033,38,Female,Human Resources,HR Specialist,Bachelor,Married,,4172.0,Yes,2,1.0,3.0,2,No
+E0933,56,Female,IT,Systems Analyst,College,Married,30.0,11378.0,No,3,2.0,4.0,1,No
+E0277,27,Female,Research & Development,Research Scientist,Master,Divorced,6.0,5383.0,No,1,4.0,3.0,2,No
+E0292,37,Male,Research & Development,Research Scientist,Below College,Married,10.0,8280.0,Yes,1,2.0,1.0,5,No
+E0136,42,Female,Research & Development,Research Scientist,Below College,Married,16.0,7816.0,No,3,3.0,4.0,1,No
+E0225,43,Male,IT,,Below College,Divorced,3.0,2833.0,No,4,4.0,4.0,3,No
+E0119,50,Female,Research & Development,,College,Married,22.0,9819.0,No,3,1.0,1.0,2,No
+E0490,43,Male,Research & Development,Research Scientist,Master,Single,24.0,8117.0,No,2,4.0,1.0,5,No
+E0688,39,Female,IT,Software Engineer,Bachelor,Married,3.0,,No,3,2.0,,6,No
+E0502,58,Female,Research & Development,Research Director,Doctor,Divorced,37.0,10758.0,No,4,3.0,3.0,2,No
+E0112,37,Female,Finance,Accountant,Bachelor,Divorced,12.0,8215.0,No,3,4.0,2.0,3,No
+E0037,26,Male,IT,Software Engineer,Below College,Married,5.0,4386.0,Yes,3,3.0,1.0,3,No
+E0958,41,Female,Sales,Sales Executive,Bachelor,Divorced,0.0,5741.0,No,2,4.0,3.0,5,Yes
+E0333,47,Male,Human Resources,HR Manager,Doctor,Married,5.0,5093.0,No,1,3.0,1.0,6,No
+E0245,36,Female,Research & Development,Research Director,Bachelor,Single,10.0,7426.0,No,2,3.0,4.0,2,No
+E0537,35,Female,Human Resources,HR Manager,Below College,Married,6.0,5224.0,Yes,4,4.0,1.0,2,No
+E0594,43,Male,Finance,Accountant,Bachelor,Single,4.0,5226.0,No,1,1.0,1.0,0,No
+E0605,18,Male,Finance,Accountant,Doctor,Married,0.0,6327.0,No,1,4.0,3.0,5,No
+E0210,20,Male,Research & Development,Research Scientist,Doctor,Single,1.0,2746.0,No,3,2.0,2.0,4,Yes
+E0816,27,Female,IT,Software Engineer,Bachelor,Married,5.0,3503.0,No,3,2.0,2.0,6,No
+E0711,35,Female,Research & Development,,Bachelor,Divorced,14.0,7059.0,No,2,1.0,2.0,4,Yes
+E0596,41,Female,Finance,,Doctor,Divorced,23.0,10297.0,No,3,4.0,1.0,5,No
+E0791,37,Male,Finance,Accountant,Bachelor,Divorced,2.0,4466.0,No,2,2.0,2.0,0,No
+E0115,40,Male,Research & Development,Research Director,College,Divorced,8.0,,Yes,2,2.0,1.0,0,No
+E0979,39,Male,Human Resources,HR Specialist,Master,Single,1.0,3998.0,No,1,4.0,,3,No
+E0193,35,Male,Sales,Sales Representative,Master,Divorced,3.0,4706.0,No,2,1.0,4.0,1,No
+E0888,38,Female,IT,Software Engineer,Bachelor,Divorced,13.0,8912.0,No,1,3.0,2.0,3,No
+E0131,43,Female,Research & Development,Research Director,Master,Single,10.0,4695.0,No,1,1.0,1.0,3,Yes
+E0243,37,Female,Sales,Sales Executive,College,Single,17.0,7435.0,Yes,4,1.0,4.0,3,No
+E0088,34,Male,Research & Development,,Doctor,Single,12.0,5950.0,No,4,2.0,3.0,2,No
+E0671,34,Female,Human Resources,HR Manager,Bachelor,Divorced,7.0,5117.0,Yes,4,2.0,1.0,0,No
+E0263,31,Male,IT,Systems Analyst,Doctor,Single,9.0,6270.0,Yes,3,3.0,4.0,3,No
+E0344,32,Female,IT,Systems Analyst,Below College,Single,8.0,6590.0,No,4,3.0,3.0,3,No
+E0190,26,Male,Sales,Sales Executive,College,Married,0.0,8333.0,Yes,2,4.0,1.0,5,No
+E0478,36,Female,Human Resources,HR Manager,Doctor,Divorced,8.0,4208.0,Yes,3,2.0,1.0,2,No
+E0151,41,Male,Finance,Finance Manager,Below College,Single,9.0,5941.0,No,3,2.0,1.0,6,No
+E0630,26,Male,IT,Systems Analyst,Below College,Married,7.0,3351.0,Yes,3,1.0,3.0,4,No
+E0555,35,Female,Finance,Financial Analyst,Master,Married,17.0,6706.0,Yes,4,3.0,3.0,4,No
+E0235,34,Male,IT,Systems Analyst,Bachelor,Single,14.0,5816.0,No,2,2.0,2.0,3,No
+E0657,29,Male,Research & Development,Research Scientist,Bachelor,Divorced,1.0,5269.0,Yes,4,2.0,4.0,1,No
+E0172,40,Female,Finance,Financial Analyst,Doctor,Divorced,15.0,7373.0,No,2,4.0,1.0,2,No
+E0139,36,Male,Research & Development,Research Director,Doctor,Married,10.0,7603.0,No,4,1.0,2.0,4,No
+E0641,50,Male,Finance,Accountant,Master,Single,0.0,4881.0,No,1,2.0,2.0,1,No
+E0860,33,Female,Human Resources,HR Specialist,Below College,Single,14.0,7233.0,No,4,4.0,3.0,4,No
+E0220,36,Female,Sales,Sales Representative,Bachelor,Married,16.0,11530.0,No,3,1.0,3.0,5,No
+E0125,30,Female,Sales,Sales Manager,Doctor,Divorced,2.0,1428.0,No,2,2.0,1.0,4,No
+E0339,39,Female,Human Resources,HR Specialist,Bachelor,Single,3.0,4896.0,No,2,1.0,2.0,0,No
+E0515,21,Male,IT,Software Engineer,College,Divorced,3.0,2399.0,No,3,4.0,1.0,1,No
+E0204,30,Female,Sales,Sales Executive,Below College,Single,7.0,4983.0,No,1,4.0,2.0,1,No
+E0814,41,Male,Research & Development,Research Scientist,Master,Single,20.0,8231.0,No,2,2.0,1.0,5,No
+E0695,30,Male,Sales,Sales Representative,Bachelor,Married,8.0,7744.0,No,1,2.0,3.0,4,Yes
+E0710,26,Male,Human Resources,HR Specialist,College,Single,6.0,5792.0,No,2,2.0,4.0,3,No
+E0456,25,Female,Sales,Sales Manager,Doctor,Divorced,0.0,4337.0,No,1,3.0,3.0,3,Yes
+E0919,44,Male,Research & Development,Research Scientist,Below College,Married,24.0,8988.0,Yes,3,3.0,2.0,0,No
+E0017,26,Male,Sales,Sales Executive,College,Single,7.0,8135.0,Yes,3,3.0,4.0,5,Yes
+E0281,29,Male,Research & Development,Research Director,Master,Divorced,2.0,3876.0,No,3,3.0,4.0,4,No
+E0357,37,Female,Human Resources,HR Manager,Bachelor,Divorced,17.0,7824.0,No,1,4.0,4.0,2,No
+E0419,41,Female,Research & Development,Research Scientist,Master,Single,20.0,11799.0,Yes,2,3.0,2.0,0,No
+E0849,43,Female,Research & Development,Research Scientist,Below College,Divorced,2.0,6700.0,No,2,4.0,3.0,2,No
+E0627,28,Female,Research & Development,Research Director,Master,Single,8.0,5841.0,No,3,2.0,2.0,5,No
+E0101,34,Female,Research & Development,Research Scientist,College,Single,6.0,6307.0,No,3,1.0,2.0,5,No
+E0999,36,Male,Finance,Finance Manager,Below College,Divorced,5.0,5654.0,Yes,4,3.0,1.0,0,No
+E0815,44,Female,Finance,Finance Manager,Below College,Divorced,19.0,9272.0,Yes,1,4.0,4.0,2,Yes
+E0654,18,Female,Finance,Accountant,College,Single,0.0,5288.0,No,4,1.0,4.0,4,No
+E0800,28,Female,Sales,Sales Manager,Bachelor,Married,5.0,6874.0,Yes,4,4.0,4.0,4,Yes
+E0853,29,Female,Human Resources,HR Manager,Below College,Divorced,11.0,6329.0,No,3,1.0,2.0,2,Yes
+E0168,43,Male,Sales,Sales Manager,Below College,Single,17.0,6279.0,Yes,4,3.0,2.0,1,No
+E0301,33,Female,Sales,Sales Representative,Bachelor,Single,8.0,6167.0,Yes,4,4.0,4.0,4,No
+E0989,35,Male,IT,Systems Analyst,Doctor,Single,3.0,8095.0,No,1,2.0,4.0,4,No
+E0615,37,Female,Research & Development,Laboratory Technician,Bachelor,Single,8.0,6388.0,Yes,3,3.0,3.0,6,No
+E0698,41,Male,Finance,Finance Manager,College,Single,7.0,4958.0,No,2,3.0,3.0,5,No
+E0559,25,Female,Human Resources,HR Manager,Below College,Divorced,2.0,3424.0,Yes,2,3.0,4.0,3,No
+E0795,23,Male,Sales,Sales Representative,Below College,Divorced,5.0,4155.0,Yes,3,4.0,4.0,2,Yes
+E0783,27,Male,Research & Development,Laboratory Technician,Below College,Divorced,6.0,6266.0,No,3,1.0,4.0,5,No
+E0324,37,Female,IT,Systems Analyst,Master,Married,10.0,7005.0,Yes,2,2.0,4.0,1,No
+E0751,30,Female,Finance,Accountant,Below College,Married,1.0,3122.0,No,1,1.0,4.0,0,No
+E0002,43,Male,Research & Development,Laboratory Technician,Bachelor,Married,3.0,5881.0,No,2,1.0,4.0,0,No
+E0975,29,Female,IT,IT Support,Below College,Divorced,4.0,5676.0,Yes,3,4.0,3.0,0,No
+E0285,18,Female,Sales,Sales Executive,Bachelor,Married,0.0,4575.0,No,4,4.0,2.0,3,No
+E0298,33,Male,Human Resources,HR Specialist,Master,Single,15.0,6625.0,Yes,3,2.0,2.0,3,No
+E0054,41,Male,Research & Development,Research Scientist,Below College,Single,1.0,5590.0,No,1,2.0,1.0,5,No
+E0258,28,Male,IT,,Doctor,Divorced,8.0,5139.0,Yes,1,2.0,1.0,2,Yes
+E0076,18,Female,Sales,Sales Executive,Below College,Single,0.0,2850.0,Yes,3,4.0,2.0,1,No
+E0625,32,Male,Research & Development,Research Director,Bachelor,Single,5.0,4914.0,No,1,1.0,2.0,2,Yes
+E0692,21,Female,Finance,Accountant,Below College,Single,1.0,4171.0,Yes,4,2.0,4.0,0,Yes
+E0016,18,Male,Research & Development,Research Scientist,Bachelor,Married,0.0,3343.0,Yes,2,2.0,1.0,2,No
+E0621,37,Male,Research & Development,Research Director,Master,Divorced,2.0,3377.0,No,3,4.0,3.0,3,Yes
+E0819,48,Female,IT,IT Support,Below College,Divorced,6.0,4865.0,No,4,3.0,3.0,1,No
+E0803,37,Female,Sales,Sales Executive,Bachelor,Married,4.0,4511.0,No,4,1.0,4.0,6,No
+E0480,35,Female,Research & Development,Research Director,Doctor,Single,14.0,6094.0,No,1,4.0,1.0,5,Yes
+E0154,27,Female,Human Resources,HR Manager,Master,Divorced,1.0,4225.0,No,4,1.0,4.0,1,Yes
+E0577,52,Male,Research & Development,Research Scientist,College,Single,23.0,9098.0,Yes,4,1.0,4.0,1,No
+E0776,32,Male,IT,IT Support,Below College,Divorced,6.0,6541.0,No,2,2.0,2.0,1,No
+E0829,45,Male,Research & Development,Research Director,College,Single,22.0,10663.0,No,4,4.0,4.0,0,No
+E0709,30,Male,Sales,Sales Executive,Doctor,Single,3.0,6740.0,No,4,3.0,4.0,6,No
+E0785,36,Female,Research & Development,Research Scientist,Master,Married,8.0,6027.0,No,2,2.0,2.0,1,Yes
+E0586,37,Male,Human Resources,HR Manager,Bachelor,Divorced,11.0,5639.0,No,2,1.0,2.0,4,No
+E0286,26,Female,IT,IT Support,Doctor,Divorced,6.0,5646.0,Yes,2,1.0,2.0,3,Yes
+E0869,34,Male,Research & Development,Research Scientist,Below College,Married,1.0,4216.0,Yes,3,1.0,2.0,5,No
+E0905,32,Male,Research & Development,Research Scientist,Bachelor,Single,5.0,5514.0,No,4,3.0,4.0,4,No
+E0541,43,Male,Research & Development,Research Scientist,Below College,Single,3.0,5291.0,No,1,2.0,2.0,3,No
+E0392,32,Female,Research & Development,Laboratory Technician,Master,Divorced,13.0,8084.0,No,1,4.0,,1,No
+E0353,29,Female,Research & Development,Research Scientist,Master,Single,3.0,3575.0,No,3,2.0,3.0,2,No
+E0964,36,Female,Human Resources,HR Specialist,Doctor,Married,9.0,6541.0,No,3,3.0,2.0,1,No
+E0018,25,Male,Finance,Accountant,College,Divorced,1.0,5728.0,No,1,4.0,2.0,1,No
+E0082,27,Male,IT,Systems Analyst,Doctor,Married,2.0,7284.0,No,2,1.0,2.0,5,No
+E0309,24,Female,Finance,Accountant,College,Divorced,1.0,5781.0,No,4,2.0,3.0,5,No
+E0152,38,Male,Research & Development,Research Director,College,Married,1.0,8001.0,No,3,4.0,3.0,6,No
+E0792,36,Male,Sales,Sales Executive,Master,Divorced,10.0,7411.0,No,3,1.0,2.0,3,No
+E0438,18,Male,IT,IT Support,Below College,Married,0.0,5750.0,No,2,3.0,4.0,6,No
+E0341,42,Male,Research & Development,Research Scientist,Bachelor,Single,7.0,7268.0,No,3,4.0,2.0,1,No
+E0427,51,Male,Research & Development,Laboratory Technician,Bachelor,Married,27.0,10927.0,Yes,4,4.0,1.0,0,No
+E0646,34,Male,Research & Development,Laboratory Technician,Bachelor,Single,14.0,7185.0,Yes,2,2.0,4.0,1,No
+E0948,37,Female,Research & Development,Research Scientist,Doctor,Single,6.0,5590.0,No,3,3.0,2.0,4,No
+E0612,33,Male,Research & Development,Research Scientist,College,Married,6.0,5099.0,No,3,1.0,1.0,6,No
+E0689,27,Male,Human Resources,HR Manager,College,Divorced,7.0,5076.0,No,3,4.0,3.0,1,No
+E0993,47,Female,Sales,Sales Manager,Master,Divorced,0.0,5867.0,Yes,4,3.0,3.0,4,Yes
+E0835,40,Female,Research & Development,Research Scientist,College,Divorced,7.0,5253.0,Yes,4,2.0,1.0,1,No
+E0034,26,Male,Research & Development,Research Director,Doctor,Married,2.0,6408.0,No,2,2.0,3.0,6,No
+E0566,40,Female,Sales,Sales Representative,Doctor,Divorced,6.0,3025.0,No,4,1.0,2.0,4,No
+E0361,35,Male,Research & Development,Research Scientist,Below College,Single,10.0,4630.0,Yes,3,1.0,4.0,1,No
+E0188,29,Female,Human Resources,HR Specialist,Master,Single,10.0,5190.0,No,1,3.0,4.0,0,No
+E0808,44,Male,Research & Development,Laboratory Technician,Below College,Single,24.0,7065.0,No,3,3.0,2.0,2,No
+E0867,30,Male,IT,IT Support,Doctor,Single,12.0,8943.0,No,3,4.0,2.0,6,No
+E0094,23,Male,Sales,Sales Representative,College,Married,2.0,2805.0,No,3,1.0,2.0,3,No
+E0328,44,Male,Research & Development,Research Scientist,College,Married,21.0,8523.0,Yes,2,3.0,3.0,5,No
+E0831,33,Male,Research & Development,Laboratory Technician,Below College,Divorced,10.0,5006.0,No,2,2.0,1.0,5,Yes
+E0717,29,Female,Research & Development,Research Scientist,College,Married,3.0,3739.0,Yes,2,4.0,4.0,5,No
+E0375,33,Female,IT,Software Engineer,Bachelor,Married,3.0,7132.0,No,2,2.0,2.0,5,Yes
+E0731,53,Male,Sales,Sales Representative,Master,Single,29.0,9626.0,No,3,2.0,3.0,5,No
+E0260,32,Female,Research & Development,Laboratory Technician,Doctor,Divorced,11.0,6506.0,Yes,1,4.0,1.0,6,No
+E0973,47,Male,Human Resources,HR Specialist,Below College,Married,22.0,10151.0,Yes,3,2.0,3.0,6,No
+E0820,34,Male,Research & Development,Laboratory Technician,Master,Married,5.0,4825.0,No,3,4.0,2.0,3,No
+E0854,22,Female,IT,Systems Analyst,College,Divorced,2.0,2661.0,No,2,2.0,3.0,4,No
+E0801,18,Male,Sales,Sales Representative,Bachelor,Married,0.0,3742.0,No,3,3.0,4.0,0,No
+E0251,45,Male,Sales,Sales Representative,Master,Divorced,21.0,8390.0,Yes,4,2.0,2.0,4,No
+E0500,28,Male,Research & Development,Research Scientist,Bachelor,Married,9.0,4747.0,No,3,3.0,1.0,3,No
+E0080,40,Female,Research & Development,Research Scientist,Below College,Divorced,4.0,5691.0,Yes,1,4.0,1.0,5,Yes
+E0528,43,Female,Research & Development,Research Scientist,Doctor,Divorced,18.0,8765.0,Yes,3,4.0,3.0,2,Yes
+E0340,40,Male,Sales,Sales Executive,Master,Divorced,5.0,4423.0,No,2,3.0,4.0,5,No
+E0160,37,Male,Research & Development,Research Director,Below College,Divorced,3.0,3292.0,No,1,2.0,4.0,1,No
+E0439,35,Female,IT,Systems Analyst,Doctor,Divorced,11.0,9792.0,No,2,4.0,4.0,0,Yes
+E0959,43,Male,Research & Development,Laboratory Technician,Below College,Divorced,8.0,7740.0,Yes,1,3.0,2.0,3,No
+E0005,41,Male,Sales,Sales Manager,Below College,Single,22.0,7803.0,No,2,2.0,4.0,5,No
+E0690,44,Male,Human Resources,HR Specialist,Doctor,Married,16.0,6310.0,No,2,4.0,3.0,5,No
+E0907,27,Female,Research & Development,Research Scientist,Master,Single,3.0,6039.0,Yes,2,2.0,4.0,6,Yes
+E0687,42,Female,Sales,Sales Manager,College,Single,1.0,2872.0,Yes,3,4.0,1.0,5,No
+E0226,42,Male,Human Resources,HR Manager,Master,Married,19.0,7102.0,No,3,4.0,,1,No
+E0171,18,Female,IT,Systems Analyst,Bachelor,Married,0.0,2226.0,Yes,1,2.0,3.0,4,No
+E0704,41,Male,Human Resources,HR Manager,College,Single,4.0,5452.0,Yes,3,3.0,2.0,5,No
+E0640,39,Female,Sales,Sales Representative,Bachelor,Divorced,21.0,6477.0,No,2,1.0,2.0,5,No
+E0003,34,Female,Human Resources,HR Manager,Master,Divorced,11.0,6087.0,No,2,2.0,2.0,3,No
+E0882,25,Male,Sales,Sales Manager,Master,Single,7.0,,No,3,3.0,3.0,2,No
+E0142,29,Female,IT,IT Support,Doctor,Single,5.0,5901.0,No,3,1.0,3.0,3,No
+E0538,33,Male,Research & Development,Laboratory Technician,Below College,Married,8.0,3702.0,No,4,2.0,4.0,6,No
+E0025,26,Female,Human Resources,HR Specialist,Doctor,Single,0.0,3205.0,Yes,3,,3.0,5,No
+E0294,32,Female,Human Resources,HR Manager,Below College,Married,8.0,4795.0,No,3,2.0,3.0,4,No
+E0753,22,Female,Sales,Sales Executive,Doctor,Married,4.0,6009.0,No,4,2.0,2.0,1,No
+E0825,60,Female,Research & Development,Research Director,Below College,Divorced,1.0,4380.0,No,2,3.0,4.0,0,Yes
+E0544,33,Female,Research & Development,Laboratory Technician,Below College,Single,3.0,6237.0,No,3,3.0,,6,Yes
+E0841,44,Female,Sales,Sales Executive,Bachelor,Married,13.0,8132.0,No,4,3.0,2.0,1,No
+E0697,20,Female,IT,Software Engineer,Below College,Single,2.0,4263.0,No,2,4.0,4.0,1,No
+E0020,34,Female,IT,IT Support,College,Married,1.0,6328.0,No,3,4.0,1.0,5,No
